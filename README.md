@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.27`
+## 最新版本：`v0.5.28`
 
-> 版本 0.5.27：内置 GitHub Releases 直连自动更新通道（wenxin-99/insi-code），各本地端无需登录或依赖中转服务器即可自动检测、SHA-256 强校验下载并静默覆盖升级，同时保留 Insi 服务器自动回退；并包含 0.5.26 流式思考与回复全阶段状态优化、0.5.25 Web 同款动态问候语及 0.5.24 实时预览与子智能体全量修复。
+> 版本 0.5.28：全面升级流式回复「逐行渐显」丝滑渲染体验（正文与代码块按自然视觉行柔和淡入微上浮，严格保护加粗/行内代码/链接不撕裂，突发输出自适应追帧、历史消息零动画、支持系统减少动效设置），并将流式状态提示升级为三竖条柔光律动信号；延续 GitHub Releases 直连自动更新通道与既有全量稳定性修复。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.27.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/Insi-Code-Setup-0.5.27.exe)（214.93 MB）
-- **SHA-256**：`59b9af5e2f98e52994f7f1577c61f297b6020fd9c9af2a774a390fdc99bca1c4`
+- **直接下载**：[Insi-Code-Setup-0.5.28.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.28/Insi-Code-Setup-0.5.28.exe)（214.93 MB）
+- **SHA-256**：`33d4aea393d58480840d78f5e3aaa88cc2c8fb3bc435e070d0e515bff2d0d0f8`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
