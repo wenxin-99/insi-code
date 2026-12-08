@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.29`
+## 最新版本：`v0.5.30`
 
-> 版本 0.5.29：彻底修复 Windows 客户端点击「重启并覆盖更新」退出后无后续的问题（改用 UTF-8 BOM PowerShell 独立更新守护进程与纯 ASCII Base64 派生启动，根治中文用户名路径下 cmd.exe chcp 65001 失效导致的路径乱码，新增父进程/文件锁等待、NSIS 原地覆盖参数 `/S --updated --force-run /D=`、自动重启兜底及失败回退图形向导，并落盘 updates/last-update.log 排障日志）；保留 v0.5.28 流式回复「逐行渐显」丝滑渲染与 Codex 内核免重启一键热更新。
+> 版本 0.5.30：全面升级本地端排版与数学公式显示（内置离线 KaTeX 渲染块级/行内 LaTeX 公式、行列式/矩阵/分式/\boxed{}、悬停一键复制 LaTeX 与货币 $ 防误判；优化正文行距、独立加粗步骤小节层次、嵌套与任务复选框列表、GFM 表格列对齐、引用块卡片与行内代码样式，并清洗截断 Shell 命令行残留转义引号；流式逐行渐显同步保护多行与行内公式不被截断）。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.29.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.29/Insi-Code-Setup-0.5.29.exe)（214.93 MB）
-- **SHA-256**：`5cc791d1ef946e5e3779778744c64e6c10ae28ab40672e3b4a1e16a36d8664fd`
+- **直接下载**：[Insi-Code-Setup-0.5.30.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.30/Insi-Code-Setup-0.5.30.exe)（216.86 MB）
+- **SHA-256**：`f4edc0bd79585b5929f6e3c94814b16f97d8e9b2d299177e4641f0f1634c1ee5`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
