@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T03:26:35.872Z",
+  "updatedAt": "2026-12-08T04:11:53.567Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.5.29",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.5.29/Insi-Code-Setup-0.5.29.exe",
-      "sha256": "5cc791d1ef946e5e3779778744c64e6c10ae28ab40672e3b4a1e16a36d8664fd",
-      "sizeBytes": 225371085,
-      "notes": "版本 0.5.29：彻底修复 Windows 客户端点击「重启并覆盖更新」退出后无后续的问题（改用 UTF-8 BOM PowerShell 独立更新守护进程与纯 ASCII Base64 派生启动，根治中文用户名路径下 cmd.exe chcp 65001 失效导致的路径乱码，新增父进程/文件锁等待、NSIS 原地覆盖参数 `/S --updated --force-run /D=`、自动重启兜底及失败回退图形向导，并落盘 updates/last-update.log 排障日志）；保留 v0.5.28 流式回复「逐行渐显」丝滑渲染与 Codex 内核免重启一键热更新。",
-      "publishedAt": "2026-12-08T03:26:35.872Z",
+      "version": "0.5.30",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.5.30/Insi-Code-Setup-0.5.30.exe",
+      "sha256": "f4edc0bd79585b5929f6e3c94814b16f97d8e9b2d299177e4641f0f1634c1ee5",
+      "sizeBytes": 227396360,
+      "notes": "版本 0.5.30：全面升级本地端排版与数学公式显示（内置离线 KaTeX 渲染块级/行内 LaTeX 公式、行列式/矩阵/分式/\\boxed{}、悬停一键复制 LaTeX 与货币 $ 防误判；优化正文行距、独立加粗步骤小节层次、嵌套与任务复选框列表、GFM 表格列对齐、引用块卡片与行内代码样式，并清洗截断 Shell 命令行残留转义引号；流式逐行渐显同步保护多行与行内公式不被截断）。",
+      "publishedAt": "2026-12-08T04:11:53.567Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
@@ -21,7 +21,7 @@
       "sha256": "4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1",
       "sizeBytes": 181259926,
       "notes": "原版官方 @openai/codex Windows x64 执行内核热更新包（SHA-256 校验，免重启热切换）。",
-      "publishedAt": "2026-12-08T03:26:35.872Z",
+      "publishedAt": "2026-12-08T04:11:53.567Z",
       "minAppVersion": "0.1.0",
       "format": "tar.gz"
     }
