@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.31`
+## 最新版本：`v0.5.32`
 
-> 右侧「文件」「产物」支持本地查看 PPTX、PDF、DOCX、XLSX、HTML、Markdown 和音视频。修复二进制文件误报为空，支持按页查看和展开。工具参数超限后可在原线程从进度继续，自动分段需要配套网关。
+> 中断后区分成功、待核实和需重新审批的操作。支持在原线程从检查点继续，按轮次查看进度，并检查 PPTX 页数、表格错误和其他常见成品的文件结构。Web 远程续做需要配套平台更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.31.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.31/Insi-Code-Setup-0.5.31.exe)（297.99 MiB）
-- **SHA-256**：`44e7b9808b930a42677e3eab02b288836dd9be0f7b2da72720cab112953fab47`
+- **直接下载**：[Insi-Code-Setup-0.5.32.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.32/Insi-Code-Setup-0.5.32.exe)（298.00 MiB）
+- **SHA-256**：`1a8c59bb0002a562e0a0c1c24959945eb048a042e41c7f46c4528924f0e18c22`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
