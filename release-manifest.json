@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:21:07.391Z",
+  "updatedAt": "2026-12-13T15:00:21.261Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.1",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.1/Insi-Code-Setup-0.6.1.exe",
-      "sha256": "25ea1403cb9792b836ff0093701a451e1961f18dd3bd149a5ecb3f64346fac56",
-      "sizeBytes": 229217965,
-      "notes": "版本 0.6.1（热修）：修复打开右侧「编排」工作台时因 OrchestrationHubPane 中 useEffect 位于条件早返回之后触发的 React Error #310（防黑屏报错拦截）问题，新增全量源码 React Rules of Hooks AST 静态审计测试与真实 Electron 界面交互冒烟校验；完整包含 v0.6.0 多智能体团队隔离协作、自主分段恢复、桌面↔Web 云端接管收回、隔离浏览器截图自愈验收与 v0.5.41 应用内浏览器全部能力。",
-      "publishedAt": "2026-12-13T11:21:07.391Z",
+      "version": "0.6.2",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.2/Insi-Code-Setup-0.6.2.exe",
+      "sha256": "82aede113069800f82c8fc819fdc16dae1abf8b8ee8f9c6b11b9e9a64cc7a795",
+      "sizeBytes": 229230182,
+      "notes": "版本 0.6.2（稳定性与一致性里程碑）：合入全部复核候选修复（修复长文件分段写入截断与暂存损坏自恢复、修复停止后覆盖与小文件取消保护、修复跨项目/跨线程误选、修复云端接管重复/超长节点 ID 拦截与多轮授权错配撤销）；三端同步升级授权绑定取消协议并补齐按 takeoverId 绑定的旧客户端过渡兼容；补齐真实云端后台 CloudTakeoverWorker 自动消费闭环并完成真实 Oracle MySQL 8.0.29 InnoDB 多进程并发验证；完整包含 AI 自主编排 MCP、极简顶部栏与隔离预览自愈验收（EXE 解包 272/272 文件与源码构建完全一致）。",
+      "publishedAt": "2026-12-13T15:00:21.261Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
