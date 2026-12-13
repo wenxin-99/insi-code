@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T11:00:13.847Z",
+  "updatedAt": "2026-12-13T11:21:07.391Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.0",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.0/Insi-Code-Setup-0.6.0.exe",
-      "sha256": "4399b26c529ae5b17edb80d3303ad67b579457cdb019b09488c973f2ab3183ae",
-      "sizeBytes": 229217474,
-      "notes": "版本 0.6.0：Insi Code 多智能体编排与可靠交付大版本正式发布：1) 多智能体团队协作（Git Worktree 隔离并行修改 + 整合区独立验收 + 验收锚定防篡改合并 + 并发切分支与未复核提交阻断）；2) 自主执行与断点恢复闭环（持久化台账与单写者 Fencing Token、生产工具分发层超限分段续写：write_file 16 KiB / apply_patch 128 KiB / 截断 JSON 拦截 / 磁盘 SHA-256 防漂移续写）；3) 桌面↔Web 双向接管与重连收回（共享库事务认领与防伪执行令牌、作用域隔离执行、桌面重启重连对账并同步云端成果回本地台账）；4) 隔离浏览器实拍截图与「验收→截图→修复→复验」自动闭环（独立分区 insi-verify-isolated 零污染个人登录态、防删测试护栏、审批门禁默认拒绝）；5) 多项目同名文件精准消歧与低扫描预览、固定 Tailwind 扫描范围、以及三文件同提交原子 GitHub 发布流水线；6) 完整保留 v0.5.41 应用内浏览器与可视化批注体验。",
-      "publishedAt": "2026-12-13T11:00:13.847Z",
+      "version": "0.6.1",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.1/Insi-Code-Setup-0.6.1.exe",
+      "sha256": "25ea1403cb9792b836ff0093701a451e1961f18dd3bd149a5ecb3f64346fac56",
+      "sizeBytes": 229217965,
+      "notes": "版本 0.6.1（热修）：修复打开右侧「编排」工作台时因 OrchestrationHubPane 中 useEffect 位于条件早返回之后触发的 React Error #310（防黑屏报错拦截）问题，新增全量源码 React Rules of Hooks AST 静态审计测试与真实 Electron 界面交互冒烟校验；完整包含 v0.6.0 多智能体团队隔离协作、自主分段恢复、桌面↔Web 云端接管收回、隔离浏览器截图自愈验收与 v0.5.41 应用内浏览器全部能力。",
+      "publishedAt": "2026-12-13T11:21:07.391Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
