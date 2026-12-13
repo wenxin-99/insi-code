@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:00:21.261Z",
+  "updatedAt": "2026-12-13T15:49:37.106Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.2",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.2/Insi-Code-Setup-0.6.2.exe",
-      "sha256": "82aede113069800f82c8fc819fdc16dae1abf8b8ee8f9c6b11b9e9a64cc7a795",
-      "sizeBytes": 229230182,
-      "notes": "版本 0.6.2（稳定性与一致性里程碑）：合入全部复核候选修复（修复长文件分段写入截断与暂存损坏自恢复、修复停止后覆盖与小文件取消保护、修复跨项目/跨线程误选、修复云端接管重复/超长节点 ID 拦截与多轮授权错配撤销）；三端同步升级授权绑定取消协议并补齐按 takeoverId 绑定的旧客户端过渡兼容；补齐真实云端后台 CloudTakeoverWorker 自动消费闭环并完成真实 Oracle MySQL 8.0.29 InnoDB 多进程并发验证；完整包含 AI 自主编排 MCP、极简顶部栏与隔离预览自愈验收（EXE 解包 272/272 文件与源码构建完全一致）。",
-      "publishedAt": "2026-12-13T15:00:21.261Z",
+      "version": "0.6.3",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.3/Insi-Code-Setup-0.6.3.exe",
+      "sha256": "73e29bba69c8c73e9e2ecf2e664e94ccfd65595bdddc8cfee14dacd1d531cd57",
+      "sizeBytes": 229232449,
+      "notes": "版本 0.6.3（真实受控云端执行与验收闭环里程碑）：全面消除云端默认假完成回执，接入授权工作区快照与真实受控只读核验/隔离沙箱测试执行器，文件缺失、内容不符、测试失败或产物缺失绝不误报完成；新增按需产物下载端点并要求桌面收回结果时逐份校验真实字节与 SHA-256；修复历史记录阻塞队列轮询（存储层状态过滤+稳定键集分页遍历 2,000+ 历史行并支持满额空位自动续排）；消除中文与长前缀节点产物路径碰撞，移除 32 件产物静默截断（上限升至 512 并显式回传总数与清单元数据）；新增事务化授权超时与崩溃 running 节点自动收尾（标记 uncertain 且推进栅栏令牌，拦截过期执行器 409 迟到回写）；修复服务端启动期数据库瞬时不可用导致后台 Worker 永不拉起问题（受控指数退避单实例自愈）。",
+      "publishedAt": "2026-12-13T15:49:37.106Z",
       "mandatory": false,
       "format": "nsis-exe"
     }

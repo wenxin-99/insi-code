@@ -1,2 +1,2 @@
-82aede113069800f82c8fc819fdc16dae1abf8b8ee8f9c6b11b9e9a64cc7a795  Insi-Code-Setup-0.6.2.exe
+73e29bba69c8c73e9e2ecf2e664e94ccfd65595bdddc8cfee14dacd1d531cd57  Insi-Code-Setup-0.6.3.exe
 4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1  codex-engine-0.172.0-win32-x64.tar.gz
