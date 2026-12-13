@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T07:55:37.557Z",
+  "updatedAt": "2026-12-13T08:58:53.863Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.5.40",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.5.40/Insi-Code-Setup-0.5.40.exe",
-      "sha256": "b2df92c82c2e6a163cc0a2d2eaceea94d2eda317f423c0cbe2f2e5f15f2b4a5c",
-      "sizeBytes": 229167044,
-      "notes": "版本 0.5.40：1) 彻底修复多子项目工作区下相对路径文件（如 `preview/deck.pdf`）无法直接点击预览的问题：新增四级锚点路径解析器 `workspacePathResolver`，默认跳过 `.edge-tmp*` 等隐藏目录与 `node_modules`，优先对同批活跃子项目与一级子目录 O(1) 直探并自动为同名 `README.md` 归属当前子项目；同步增强右侧 PDF 预览（安全字节解码、页面阴影与键盘左右/翻页快捷键）；2) 完整延续 v0.5.39 IDE 级语法高亮/折叠/粘性吸顶/迷你地图与第三栏拖拽伸缩，以及 v0.5.38 上下文 6 维明细与 v0.5.37 Windows 跨盘升级修复。",
-      "publishedAt": "2026-12-13T07:55:37.557Z",
+      "version": "0.5.41",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.5.41/Insi-Code-Setup-0.5.41.exe",
+      "sha256": "ecd2797b67f7d77a12c8778a6117d6df227ffbf420861741e44020dfefec8df9",
+      "sizeBytes": 229188875,
+      "notes": "版本 0.5.41：全新上线 GPT/Codex 风格「应用内浏览器」右侧工作台面板（Ctrl+Shift+B）：1) 支持嵌入式多标签真实 Chromium 浏览与独立持久化登录态分区（Ctrl+1..9 快捷切页、Ctrl+T 新标签、左侧边框平滑拖拽调宽、切去 Diff/产物面板保活不重载）；2) 支持「可视化批注模式」：单击定位真实 DOM 元素或拖拽框选网页任意区域，自动截取高清局部截图并提取元素选择器与页面地址，一键添加到对话或直发 AI；3) 支持从本机 Chrome / Edge 一键导入书签及导入标准 Cookie 文件（JSON / Netscape cookies.txt）；4) 打通 `insi_browser` MCP 认证环回桥接与对话流内联卡片：AI 操作网页时实时展开右侧浏览器并同步显示「正在使用应用内浏览器」卡片，点击对话内 http/https 链接直接于应用内浏览器打开；5) 完整延续 v0.5.40 多级路径预览与 PDF 增强及 v0.5.37–v0.5.39 全部改进。",
+      "publishedAt": "2026-12-13T08:58:53.863Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
