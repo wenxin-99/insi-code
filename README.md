@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.37`
+## 最新版本：`v0.5.38`
 
-> 版本 0.5.37：1) 彻底修复 Windows 跨盘升级卡死故障（旧版装在 D:/E: 盘且系统 %TEMP% 在 C: 盘时，原 NSIS un.atomicRMDir 跨卷 Rename 触发 error 2 并误报“Insi Code 无法关闭”的问题），新增 NSIS 同盘临时目录桥接与同盘原子卸载逻辑，兼容从 0.5.30–0.5.36 无痛原地覆盖升级；2) 完整包含 v0.5.33–v0.5.36 全路线编排能力：统一 Run/Node/Effect/Error 协议与跨进程租约台账、Git Worktree 隔离多智能体协作与冲突检测、突破 24 MiB 限制的流式成品验收（EXE/MP4/PPTX/XLSX/DOCX/HTML）与 7 维任务记忆自治运行。
+> 版本 0.5.38：1) 上下文容量浮窗全面升级：新增 6 维上下文组成占比明细（消息 / 系统工具 / 其他 / MCP 工具 / 技能 / 系统提示词，按占比降序蓝色渐变圆点 + 分段蓝色进度条 + 精确 100.0% 占比与 Token 悬停提示），同时保留平均缓存命中率与累计输入/缓存/输出统计；2) 全任务文件直达右侧第三栏预览：修复子目录生成文件（如 build_deck.py、render_preview.py、preview/deck.pdf、README.md）在正文回复、工具步骤行、媒体卡片与附件中无法直接预览的问题，支持浅层子目录自动解析、相对链接识别、点击直开右侧第三栏预览、行号高亮定位、文件上下切换、源码行号与深浅色主题适配及一键复制；3) 延续 v0.5.37 Windows 跨盘升级修复与 v0.5.33–v0.5.36 全路线编排能力。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.37.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.37/Insi-Code-Setup-0.5.37.exe)（218.53 MB）
-- **SHA-256**：`6177f30d366c58c4316af17bedac2e51c813278d50f7329f6f7179d82c80c1af`
+- **直接下载**：[Insi-Code-Setup-0.5.38.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.38/Insi-Code-Setup-0.5.38.exe)（218.54 MB）
+- **SHA-256**：`716a8ba1503ca4e8c1efd8586b063604334da2ac83b0682e374ebee08483b4af`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
