@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.39`
+## 最新版本：`v0.5.40`
 
-> 版本 0.5.39：1) 右侧第三栏代码预览全面升级为 VS Code / IDE 级阅读体验：内置 Light+ / Dark+ 语法高亮（含 `#RRGGBB` 颜色字面量内联色块）、垂直缩进参考线、代码块交互折叠（gutter 折叠箭头与折叠行计数）、Sticky Scroll 粘性作用域吸顶（深层滚动固定显示所属 function/class/def 声明并支持点击直达）、右侧高分屏语法着色迷你地图（支持点击与拖拽滑块定位）、`Ctrl+F` 实时查找跳转与自动换行切换，并改为全高无缝铺满布局；2) 右侧第三栏（任务产物预览 / 变更审查 Diff / 回合交付抽屉）全部支持左边界拖拽自由左右伸缩宽度、双击分隔条一键还原与宽度持久化记忆；3) 完整延续 v0.5.38 上下文 6 维组成明细、全任务文件点击预览与 v0.5.37 Windows 跨盘升级修复。
+> 版本 0.5.40：1) 彻底修复多子项目工作区下相对路径文件（如 `preview/deck.pdf`）无法直接点击预览的问题：新增四级锚点路径解析器 `workspacePathResolver`，默认跳过 `.edge-tmp*` 等隐藏目录与 `node_modules`，优先对同批活跃子项目与一级子目录 O(1) 直探并自动为同名 `README.md` 归属当前子项目；同步增强右侧 PDF 预览（安全字节解码、页面阴影与键盘左右/翻页快捷键）；2) 完整延续 v0.5.39 IDE 级语法高亮/折叠/粘性吸顶/迷你地图与第三栏拖拽伸缩，以及 v0.5.38 上下文 6 维明细与 v0.5.37 Windows 跨盘升级修复。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.39.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.39/Insi-Code-Setup-0.5.39.exe)（218.55 MB）
-- **SHA-256**：`ea32a5a8c27f35056e81812c31970a88c302c1f5437f6a569e75de77e67dc240`
+- **直接下载**：[Insi-Code-Setup-0.5.40.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.40/Insi-Code-Setup-0.5.40.exe)（218.55 MB）
+- **SHA-256**：`b2df92c82c2e6a163cc0a2d2eaceea94d2eda317f423c0cbe2f2e5f15f2b4a5c`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
