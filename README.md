@@ -2,15 +2,15 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.32`
+## 最新版本：`v0.5.36`
 
-> 中断后区分成功、待核实和需重新审批的操作。支持在原线程从检查点继续，按轮次查看进度，并检查 PPTX 页数、表格错误和其他常见成品的文件结构。Web 远程续做需要配套平台更新。
+> 版本 0.5.36（涵盖 v0.5.33–v0.5.36 全路线落地）：1) 统一编排与可靠恢复：桌面端与 Web 端共享统一 Run/Node/Effect/Error 协议，持久化节点检查点、租约 Fencing 防过期执行器、失败节点单跑与成功节点复用、GitHub Release/本地文件/Git 外部副作用只读核对、防删测试/弱断言守卫与断电崩溃恢复；2) 多智能体协作引擎：自动拆解并行只读审查与 Git Worktree 隔离修改 DAG、文件行级冲突检测与统一 Token/成本预算熔断；3) 深度流式成品验收：彻底突破 24 MiB 限制，支持 300+ MiB EXE/PE 流式校验、MP4/MOV 流式 Atom 时长与音轨检测、PPTX 空白页/溢出/遮挡检测、XLSX 公式错误检测、DOCX 媒体完整性、HTML 浏览器探活与可追溯 Markdown 验收报告；4) 结构化 7 维任务记忆与自治长跑：支持跨模型无缝继承、授权范围内云端接管与异常/预算/重复错误自动熔断。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.32.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.32/Insi-Code-Setup-0.5.32.exe)（298.00 MiB）
-- **SHA-256**：`1a8c59bb0002a562e0a0c1c24959945eb048a042e41c7f46c4528924f0e18c22`
-- **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
+- **直接下载**：[Insi-Code-Setup-0.5.36.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.36/Insi-Code-Setup-0.5.36.exe)（218.53 MB）
+- **SHA-256**：`1d5b70a67400a19c66d18901fc9b3545c5e3158367a03ba5bd203ce4ddb13733`
+
 
 ### 自动更新机制
 
