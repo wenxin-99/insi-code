@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.5.38`
+## 最新版本：`v0.5.39`
 
-> 版本 0.5.38：1) 上下文容量浮窗全面升级：新增 6 维上下文组成占比明细（消息 / 系统工具 / 其他 / MCP 工具 / 技能 / 系统提示词，按占比降序蓝色渐变圆点 + 分段蓝色进度条 + 精确 100.0% 占比与 Token 悬停提示），同时保留平均缓存命中率与累计输入/缓存/输出统计；2) 全任务文件直达右侧第三栏预览：修复子目录生成文件（如 build_deck.py、render_preview.py、preview/deck.pdf、README.md）在正文回复、工具步骤行、媒体卡片与附件中无法直接预览的问题，支持浅层子目录自动解析、相对链接识别、点击直开右侧第三栏预览、行号高亮定位、文件上下切换、源码行号与深浅色主题适配及一键复制；3) 延续 v0.5.37 Windows 跨盘升级修复与 v0.5.33–v0.5.36 全路线编排能力。
+> 版本 0.5.39：1) 右侧第三栏代码预览全面升级为 VS Code / IDE 级阅读体验：内置 Light+ / Dark+ 语法高亮（含 `#RRGGBB` 颜色字面量内联色块）、垂直缩进参考线、代码块交互折叠（gutter 折叠箭头与折叠行计数）、Sticky Scroll 粘性作用域吸顶（深层滚动固定显示所属 function/class/def 声明并支持点击直达）、右侧高分屏语法着色迷你地图（支持点击与拖拽滑块定位）、`Ctrl+F` 实时查找跳转与自动换行切换，并改为全高无缝铺满布局；2) 右侧第三栏（任务产物预览 / 变更审查 Diff / 回合交付抽屉）全部支持左边界拖拽自由左右伸缩宽度、双击分隔条一键还原与宽度持久化记忆；3) 完整延续 v0.5.38 上下文 6 维组成明细、全任务文件点击预览与 v0.5.37 Windows 跨盘升级修复。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.5.38.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.38/Insi-Code-Setup-0.5.38.exe)（218.54 MB）
-- **SHA-256**：`716a8ba1503ca4e8c1efd8586b063604334da2ac83b0682e374ebee08483b4af`
+- **直接下载**：[Insi-Code-Setup-0.5.39.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.5.39/Insi-Code-Setup-0.5.39.exe)（218.55 MB）
+- **SHA-256**：`ea32a5a8c27f35056e81812c31970a88c302c1f5437f6a569e75de77e67dc240`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
