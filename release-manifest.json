@@ -14,5 +14,16 @@
       "format": "nsis-exe"
     }
   },
-  "codexEngine": {}
+  "codexEngine": {
+    "win32-x64": {
+      "version": "0.172.0",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz",
+      "sha256": "4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1",
+      "sizeBytes": 181259926,
+      "notes": "原版官方 @openai/codex Windows x64 执行内核热更新包（SHA-256 校验，免重启热切换）。",
+      "publishedAt": "2026-12-13T04:01:50.349Z",
+      "minAppVersion": "0.1.0",
+      "format": "tar.gz"
+    }
+  }
 }
