@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.4`
+## 最新版本：`v0.6.5`
 
-> 版本 0.6.4（结构化验收契约、受控多框架测试与大规模产物分页验真里程碑）：合入 v0.6.3 独立复核全部 3 项候选修复（短语/否定/文件-条件精确绑定、禁止测试退化为语法检查、产物清单完整哈希与下载后二次授权复核）；新增双端共享结构化验收契约（file_exists/contains/not_contains/regex/sha256/syntax_check/run_node_test/run_npm_test/run_vitest/run_pytest/artifact_present）并输出逐条可追溯证据；完善受控白名单 npm test、本地 Vitest 与 pytest 沙箱执行器（严禁任意 Shell 注入，缺运行环境诚实报未执行）；新增超 512 件大规模产物清单原子持久化与桌面端自动分页取回全量 SHA-256 校验；内置 codex.exe 启动统一关闭 check_for_update_on_startup，彻底消除离线测试与运行期未授权 github.com 外联。
+> 版本 0.6.5（子智能体独立编辑器与双内核/Codex 原生多智能体全链路实装）：升级设置页子智能体为独立现代卡片编辑视图，新增本机用户/当前项目作用域隔离、8 色双目颜色徽标、模型绑定、5 档可用工具权限（含 9 组细粒度自定义工具勾选）与「注入 AGENTS.md」独立开关，内置预设支持保护身份前提下自定义参数与一键恢复默认；对话输入框 @ 补全自动按工作区过滤并展示颜色徽标与权限标签；运行期在 Codex 与 Builtin 双内核真实拦截禁用工具分组与 MCP 挂载、关闭 AGENTS.md 时同步下发 project_doc_max_bytes=0，并实时物化同步 <codexHome>/agents/<slug>.toml 注册至 Codex 0.172.0 原生多智能体引擎。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.4.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.4/Insi-Code-Setup-0.6.4.exe)（218.61 MB）
-- **SHA-256**：`91aca6248a01a3d617116e785dfa92b58bbe13b7b4ac3fd2770444099a3edbf8`
+- **直接下载**：[Insi-Code-Setup-0.6.5.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.5/Insi-Code-Setup-0.6.5.exe)（218.62 MB）
+- **SHA-256**：`58695a65c222048689856bd6593e4cdbac2f9126c602f8407aa22cca09e9e26a`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
