@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.5`
+## 最新版本：`v0.6.6`
 
-> 版本 0.6.5（子智能体独立编辑器与双内核/Codex 原生多智能体全链路实装）：升级设置页子智能体为独立现代卡片编辑视图，新增本机用户/当前项目作用域隔离、8 色双目颜色徽标、模型绑定、5 档可用工具权限（含 9 组细粒度自定义工具勾选）与「注入 AGENTS.md」独立开关，内置预设支持保护身份前提下自定义参数与一键恢复默认；对话输入框 @ 补全自动按工作区过滤并展示颜色徽标与权限标签；运行期在 Codex 与 Builtin 双内核真实拦截禁用工具分组与 MCP 挂载、关闭 AGENTS.md 时同步下发 project_doc_max_bytes=0，并实时物化同步 <codexHome>/agents/<slug>.toml 注册至 Codex 0.172.0 原生多智能体引擎。
+> 版本 0.6.6（活动发币高定卡片桌面实时弹窗、会话级关闭重弹与异步生图/本地参考图修复）：桌面端正式合入活动发币黑曜金/极光晶/朱红丝三主题高定领取卡片，修复 React 19 批处理导致 SSE 推送不重拉、登录/重连后未补拉活动及缓存未禁用问题，并在登录后/重连/窗口回焦/60s 轮询全链路自动拉取并支持关闭后刷新重弹（未领取且有余量时）；MCP 生图升级为异步提交与幂等轮询（防 30s 超时与重复扣费，兼容旧同步服务端）并新增桌面端本地参考图文件读取（扩展名/15MB/魔数安全校验）。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.5.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.5/Insi-Code-Setup-0.6.5.exe)（218.62 MB）
-- **SHA-256**：`58695a65c222048689856bd6593e4cdbac2f9126c602f8407aa22cca09e9e26a`
+- **直接下载**：[Insi-Code-Setup-0.6.6.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.6/Insi-Code-Setup-0.6.6.exe)（218.73 MB）
+- **SHA-256**：`7d3edd474108756a7b486b29d8630379b057ceb18f6dd97dc3fbd959adf327e4`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
