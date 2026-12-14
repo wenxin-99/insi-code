@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.3`
+## 最新版本：`v0.6.4`
 
-> 版本 0.6.3（真实受控云端执行与验收闭环里程碑）：全面消除云端默认假完成回执，接入授权工作区快照与真实受控只读核验/隔离沙箱测试执行器，文件缺失、内容不符、测试失败或产物缺失绝不误报完成；新增按需产物下载端点并要求桌面收回结果时逐份校验真实字节与 SHA-256；修复历史记录阻塞队列轮询（存储层状态过滤+稳定键集分页遍历 2,000+ 历史行并支持满额空位自动续排）；消除中文与长前缀节点产物路径碰撞，移除 32 件产物静默截断（上限升至 512 并显式回传总数与清单元数据）；新增事务化授权超时与崩溃 running 节点自动收尾（标记 uncertain 且推进栅栏令牌，拦截过期执行器 409 迟到回写）；修复服务端启动期数据库瞬时不可用导致后台 Worker 永不拉起问题（受控指数退避单实例自愈）。
+> 版本 0.6.4（结构化验收契约、受控多框架测试与大规模产物分页验真里程碑）：合入 v0.6.3 独立复核全部 3 项候选修复（短语/否定/文件-条件精确绑定、禁止测试退化为语法检查、产物清单完整哈希与下载后二次授权复核）；新增双端共享结构化验收契约（file_exists/contains/not_contains/regex/sha256/syntax_check/run_node_test/run_npm_test/run_vitest/run_pytest/artifact_present）并输出逐条可追溯证据；完善受控白名单 npm test、本地 Vitest 与 pytest 沙箱执行器（严禁任意 Shell 注入，缺运行环境诚实报未执行）；新增超 512 件大规模产物清单原子持久化与桌面端自动分页取回全量 SHA-256 校验；内置 codex.exe 启动统一关闭 check_for_update_on_startup，彻底消除离线测试与运行期未授权 github.com 外联。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.3.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.3/Insi-Code-Setup-0.6.3.exe)（218.61 MB）
-- **SHA-256**：`73e29bba69c8c73e9e2ecf2e664e94ccfd65595bdddc8cfee14dacd1d531cd57`
+- **直接下载**：[Insi-Code-Setup-0.6.4.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.4/Insi-Code-Setup-0.6.4.exe)（218.61 MB）
+- **SHA-256**：`91aca6248a01a3d617116e785dfa92b58bbe13b7b4ac3fd2770444099a3edbf8`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
