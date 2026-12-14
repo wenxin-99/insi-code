@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.6`
+## 最新版本：`v0.6.7`
 
-> 版本 0.6.6（活动发币高定卡片桌面实时弹窗、会话级关闭重弹与异步生图/本地参考图修复）：桌面端正式合入活动发币黑曜金/极光晶/朱红丝三主题高定领取卡片，修复 React 19 批处理导致 SSE 推送不重拉、登录/重连后未补拉活动及缓存未禁用问题，并在登录后/重连/窗口回焦/60s 轮询全链路自动拉取并支持关闭后刷新重弹（未领取且有余量时）；MCP 生图升级为异步提交与幂等轮询（防 30s 超时与重复扣费，兼容旧同步服务端）并新增桌面端本地参考图文件读取（扩展名/15MB/魔数安全校验）。
+> 版本 0.6.7（桌面实时流式同步合批节流与 429 退避加固）：将流式事件推送间隔由 140ms 调优为 450ms，新增 tool_output_delta / tool_update / status / token_usage_updated 相邻事件合并与 64 条缓冲上限保护，移除 tool_update 立即刷网以显著降低并发请求数；新增 HTTP 429 Retry-After 自动退避与终态关键事件（turn_start / approval_required / turn_complete / turn_error）保活补发，避免长思考或工具高频输出触发网关限流中断。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.6.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.6/Insi-Code-Setup-0.6.6.exe)（218.73 MB）
-- **SHA-256**：`7d3edd474108756a7b486b29d8630379b057ceb18f6dd97dc3fbd959adf327e4`
+- **直接下载**：[Insi-Code-Setup-0.6.7.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.7/Insi-Code-Setup-0.6.7.exe)（218.73 MB）
+- **SHA-256**：`9dedd2e916dabc8bbea3971c26d7c1045436ac8f0a901a9201ec0db52c9c84b4`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
