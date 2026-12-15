@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.10`
+## 最新版本：`v0.6.11`
 
-> 版本 0.6.10（对话轮次定位条 + 多厂商 BYOK 模型直连与 5 协议引擎）：新增消息区左侧鱼眼伸缩「轮次对话定位条」与悬停摘要浮卡（支持长对话轨道独立防挤扁滚动、单次可见锚点追踪、键盘焦点离开/Esc 关闭、复合 Emoji 无损截断及 pending/aborted 精准状态展示）；「设置 → 模型设置」新增 35+ 主流国内外厂商预设目录（智谱/Kimi/MiniMax/DeepSeek/阿里云百炼/Xiaomi MiMo/腾讯 TokenHub/火山方舟/阶跃星辰/OpenAI/Anthropic/xAI/Google Gemini/硅基流动/OpenRouter/OpenCode Go & Zen 及自定义供应商），API Key 经系统 safeStorage 本地加密存储且不参与云同步；完整支持 Anthropic Messages、Chat Completions、Responses、Google Interactions、Google generateContent 5 种协议的流式正文/思考/工具调用、单模型测通、远端模型拉取、未登录直连执行、HTTP 200 内嵌与纯文本错误帧拦截、空闲超时先 reject 后取消及截断工具批次扣留。
+> 版本 0.6.11（全厂商模型拉取治理、能力自动识别与连通性加固）：远端 /models 拉取自动过滤 ASR/STT/TTS/声音复刻/音色设计/Embedding/Rerank/生图/生视频/纯OCR/审核等非对话模型（覆盖小米 MiMo、硅基流动、MiniMax、智谱、OpenAI、xAI、Google Gemini、阿里云百炼等），并支持就地补全已有模型规格与一键清理残留非对话模型；新增双层元数据提取与 2025-2026 主流模型规格知识表，自动识别并展示上下文长度（如 1M）、最大输出长度（如 输出 128K）、视觉与思考标签并透传至 5 协议执行链；更新 Xiaomi MiMo Token Plan、腾讯 TokenHub（广州/新加坡）、Kimi Code（国内/国际）、火山方舟、阶跃星辰、OpenRouter 等 35 家预设地址与协议联动，切换 API 格式自动同步推荐 Base URL（不覆盖私有反代）并对不匹配地址提供一键纠偏；Anthropic Messages 协议支持 401/403 自动 Bearer 回退与多候选同域 /models 探测，HTML 404 错误页清洗为可读指引，模型行新增一键删除图标与最大输出编辑。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.10.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.10/Insi-Code-Setup-0.6.10.exe)（218.76 MB）
-- **SHA-256**：`809796cb15100044964c5d23013aeb061002842f1b4df2581b3b06111fdfd54a`
+- **直接下载**：[Insi-Code-Setup-0.6.11.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.11/Insi-Code-Setup-0.6.11.exe)（218.78 MB）
+- **SHA-256**：`8b9376de4d0bb5c6b6404fb32fe6823f364bff8e0bda2c5caab772ec5370aee4`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
