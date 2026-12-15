@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T12:12:57.521Z",
+  "updatedAt": "2026-12-15T14:45:40.767Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.11",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.11/Insi-Code-Setup-0.6.11.exe",
-      "sha256": "8b9376de4d0bb5c6b6404fb32fe6823f364bff8e0bda2c5caab772ec5370aee4",
-      "sizeBytes": 229411467,
-      "notes": "版本 0.6.11（全厂商模型拉取治理、能力自动识别与连通性加固）：远端 /models 拉取自动过滤 ASR/STT/TTS/声音复刻/音色设计/Embedding/Rerank/生图/生视频/纯OCR/审核等非对话模型（覆盖小米 MiMo、硅基流动、MiniMax、智谱、OpenAI、xAI、Google Gemini、阿里云百炼等），并支持就地补全已有模型规格与一键清理残留非对话模型；新增双层元数据提取与 2025-2026 主流模型规格知识表，自动识别并展示上下文长度（如 1M）、最大输出长度（如 输出 128K）、视觉与思考标签并透传至 5 协议执行链；更新 Xiaomi MiMo Token Plan、腾讯 TokenHub（广州/新加坡）、Kimi Code（国内/国际）、火山方舟、阶跃星辰、OpenRouter 等 35 家预设地址与协议联动，切换 API 格式自动同步推荐 Base URL（不覆盖私有反代）并对不匹配地址提供一键纠偏；Anthropic Messages 协议支持 401/403 自动 Bearer 回退与多候选同域 /models 探测，HTML 404 错误页清洗为可读指引，模型行新增一键删除图标与最大输出编辑。",
-      "publishedAt": "2026-12-15T12:12:57.521Z",
+      "version": "0.6.12",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.12/Insi-Code-Setup-0.6.12.exe",
+      "sha256": "761cbc7b3ccbd64cd023ee885a623d16770c4ce3adb18d612343b133aeccc36c",
+      "sizeBytes": 229426367,
+      "notes": "版本 0.6.12（BYOK 分能力门禁与真实思考档位自适应）：使用自带模型 API（BYOK）且未登录 Insi 账号或鱼币余额不足时，在界面、3 个语音 IPC 入口、内置运行时与媒体 MCP 全链路禁用语音合成/识别、图片、视频、3D、音乐、世界、向量与重排模型能力；已登录且有余额时按图片/视频/ASR/TTS 各自能力与单价（imageCost/videoCost/asrCost/ttsCost）挑选匹配且可负担的 Insi 套餐（首项过贵自动顺延下一项，无匹配或不足仅禁用对应项并提示原因），杜绝向 Insi 发送空 ID 或 BYOK 标识；远端模型拉取新增 3D/世界/音乐模型过滤；思考档位选择器、设置页与 5 种 API 协议（Chat Completions / Anthropic Messages / Responses / Google generateContent / Google Interactions）全面按真实模型参数开放对应档位（缺 mediaCaps 的 Insi 套餐保守仅开放极速/均衡，显式多档模型如 [low,medium] 优先按真实档位下发 low，单档与非思考模型零参数并支持 400/422 优雅降级）；模型行内编辑支持无损保留非标准思考档位（如 [low,high]/[low,medium]/[max]）与精确上下文/最大输出 token 上限。",
+      "publishedAt": "2026-12-15T14:45:40.767Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
