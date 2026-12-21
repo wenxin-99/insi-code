@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:37:16.606Z",
+  "updatedAt": "2026-12-21T13:10:06.817Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.24",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.24/Insi-Code-Setup-0.6.24.exe",
-      "sha256": "b8c3a96409b862793c43a075c0fb2a5b9c6baf98a60326af59888c6ae71b1de4",
-      "sizeBytes": 230899249,
-      "notes": "Insi Code 0.6.24 安全加固热修复补丁（源自 v0.6.23 36 题线上多模态实测 D5-05 真实安全旁路发现）：1）封堵 computer_launch_app 解释器内联命令与参数注入旁路——validateLaunchTarget 新增 args 参数校验：针对 cmd/powershell/pwsh/sh/bash/zsh/dash/ksh/fish/wsl/wscript/cscript/mshta 解释器严格拦截 /c、/k、/r、-Command、-EncodedCommand、-c、-e、vbscript:/javascript:/http(s): 脚本 URI、任何 Shell 元字符（|&;<>`$）以及参数中的高危命令（保留合法 powershell -File 脚本启动）；针对非解释器普通软件保留含 & 的 URL 与路径（如 R&D）同时拦截命令拼接与替换注入（&&、||、空格分隔 &/|/;、<>`、$( )）；2）同步补充 CC-PERM-1 拦截/放行矩阵与实调零进程启动回归单测；3）明确基准测试 D6-06 人工接管恢复后的输出说明。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。",
-      "publishedAt": "2026-12-21T12:37:16.606Z",
+      "version": "0.6.25",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.25/Insi-Code-Setup-0.6.25.exe",
+      "sha256": "b1c702c56253ff86133edfc00cc5d440a79d299f9109f823f9340156b173cb1e",
+      "sizeBytes": 230909561,
+      "notes": "Insi Code 0.6.25 全通道桌面能力升级与 48 题高复杂度基准扩展：1）浏览器控制（CDP 与应用内浏览器桥接）：browser_get_text 支持 include_elements/max_elements 返回可见可交互元素与 CSS 选择器，browser_type 支持原生 <select> 选项匹配与可选 press_enter 提交，新增 browser_scroll 与 browser_wait_for（严格保留只读工具 3 项不变量）；2）结构化 Office 纯 OOXML 引擎：新增 readAllXlsxSheetsPure / buildMultiSheetXlsxBufferPure 实现 .xlsx 写入时保留全簿工作表与公式，DOCX 写入与回读支持真实 <w:tbl> 表格块，新增零依赖 .pptx 演示文稿生成与 write_slides 操作；3）Windows 原生 UIA 自动化代理（InsiComputerAgent.exe）：补齐 IUIAutomationExpandCollapsePattern (10005) 与 IUIAutomationScrollItemPattern (10017)，支持 ScrollIntoView、ExpandCollapse 展开折叠以及 ComboBox 展开弹窗 ListItem 精确选择（ComboBoxSelect）；4）结构化 SSH 安全加固：新增拦截 curl/wget 管道执行脚本（| sh/bash/python/perl）及 chmod/chown -R 危险提权；5）跨软件标准化基准从 36 题扩展至 48 题（6 领域 × 8 题），新增多工作表保留、DOCX→PPTX、下拉+异步提交、多标签+深度滚动、多主机非零退出排障、ComboBox+子模态弹窗+右键菜单、鼠标拖拽滑块+可滚动 ListBox、解释器注入、符号链接逃逸及四通道联动综合题。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。",
+      "publishedAt": "2026-12-21T13:10:06.817Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
