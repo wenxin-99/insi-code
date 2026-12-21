@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:15:35.591Z",
+  "updatedAt": "2026-12-21T07:45:53.050Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.16",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.16/Insi-Code-Setup-0.6.16.exe",
-      "sha256": "b3f23f7c11b1eec5f496ed5acf28c4c711d0918fb787cc924f5b3ec0f8add9d1",
-      "sizeBytes": 230771175,
-      "notes": "Insi Code 0.6.16 改进了高负载下外部执行器进程树退出确定性（Windows taskkill 并发限流与后台确认回收）、多小时跨会话断点续扫与休眠空档隔离，以及多智能体跨模块语义契约冲突检测与可视化逐文件冲突裁决闭环（支持保留选定版本待验收、串行重排与保留现场归档）。此 Windows x64 安装包未签名。",
-      "publishedAt": "2026-12-21T05:15:35.591Z",
+      "version": "0.6.17",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.17/Insi-Code-Setup-0.6.17.exe",
+      "sha256": "3a075d52d24c7578fd4d87d1aa2ec279abfe4fb70b5fcc170737b7dd3b7abb76",
+      "sizeBytes": 230776804,
+      "notes": "Insi Code 0.6.17 修复了独立复核发现的两项高优先级缺口：1）标准调度器（TeamRunManager / MultiAgentCoordinator）自动读取、校验并向执行器下发批次断点与连续性摘要，内置默认只读执行器自动落盘完成回执，并补齐篡改/参数不匹配/非 replaySafe 拒收提示；2）跨模块冲突预检补齐 tsconfig paths 与默认别名（@/、~/、#/）解析、barrel re-export 追踪、函数签名破坏性变更检测及整合工作树增量 TypeScript 诊断拦截（合入前失败自动回滚并保留各执行器工作树），跨模块接口重构默认要求类型检查证据。此 Windows x64 安装包未签名，为可选更新。",
+      "publishedAt": "2026-12-21T07:45:53.050Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
