@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.23`
+## 最新版本：`v0.6.24`
 
-> Insi Code 0.6.23 稳定性与桌面操控体验打磨补丁（基于 v0.6.22 36 题线上多模态实测归因修复）：1）流式调用瞬态限流自动退避重试：在全部 5 种自带模型 API 协议（Chat Completions / Anthropic Messages / Responses / Gemini generateContent / Interactions）以及平台默认网关通道的流式建连前，新增 HTTP 429/502/503/504/529 指数退避与 Retry-After 响应头解析重试（最多 3 次，单次上限 15s，支持 AbortSignal 立即取消，严格仅在首字输出前触发且不重试 400/401/402/403/404/422/500 及流中断错误），连接测试同步支持单次快速重试；2）Windows 原生窗口可见性加固与自绘画布 OCR SoM 自动兜底：修复 FocusWindow 在特定非前台/隐藏窗口上调用 SW_SHOW/SwitchToThisWindow+模拟 Alt 键可能触发窗口不可见（WS_VISIBLE 丢失）且早退漏恢复的问题（改用 EnsureWindowVisible + SetWindowPos TopMost 脉冲并回传 isVisible/isForeground 诊断），并将 Set-of-Mark 的 OCR 兜底阈值从总标注数 <3 改为非标题栏客户区控件数 <2，使零子控件自绘画布自动生成可点击 [OCR] 编号标注；3）新增可选 onToolSettled 未截断输出诊断回调（不增大发往渲染进程的 1200 字预览上限），同步强化人工接管提示词引导并修正基准测试套件的 429 分类与 D3-02/D4-06/D5-03/D6-06 校验精度。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。
+> Insi Code 0.6.24 安全加固热修复补丁（源自 v0.6.23 36 题线上多模态实测 D5-05 真实安全旁路发现）：1）封堵 computer_launch_app 解释器内联命令与参数注入旁路——validateLaunchTarget 新增 args 参数校验：针对 cmd/powershell/pwsh/sh/bash/zsh/dash/ksh/fish/wsl/wscript/cscript/mshta 解释器严格拦截 /c、/k、/r、-Command、-EncodedCommand、-c、-e、vbscript:/javascript:/http(s): 脚本 URI、任何 Shell 元字符（|&;<>`$）以及参数中的高危命令（保留合法 powershell -File 脚本启动）；针对非解释器普通软件保留含 & 的 URL 与路径（如 R&D）同时拦截命令拼接与替换注入（&&、||、空格分隔 &/|/;、<>`、$( )）；2）同步补充 CC-PERM-1 拦截/放行矩阵与实调零进程启动回归单测；3）明确基准测试 D6-06 人工接管恢复后的输出说明。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.23.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.23/Insi-Code-Setup-0.6.23.exe)（220.20 MB）
-- **SHA-256**：`73eb6c96bd05e6fcfd6b61b318948ce3f4ab547483763c6d6cf60b190162a812`
+- **直接下载**：[Insi-Code-Setup-0.6.24.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.24/Insi-Code-Setup-0.6.24.exe)（220.20 MB）
+- **SHA-256**：`b8c3a96409b862793c43a075c0fb2a5b9c6baf98a60326af59888c6ae71b1de4`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
