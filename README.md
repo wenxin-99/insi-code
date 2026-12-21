@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.21`
+## 最新版本：`v0.6.22`
 
-> Insi Code 0.6.21 完成电脑控制第二阶段升级（协议优先结构化通道 + macOS 原生后端代码）：1）BuiltinNodeRuntime（BYOK/自定义模型）原生打通 browser_* 浏览器协议工具（与 Codex insi_browser 对等，含只读/审批/子智能体门禁与异常隔离）；2）新增结构化 OpenSSH 远程通道（computer_ssh_list_hosts / computer_ssh_exec，强制 BatchMode=yes 免密密钥、主机/用户名正则校验、危险命令拦截、敏感输出自动脱敏、AbortSignal 中止）；3）新增结构化 Office/表格/文档通道（computer_office_read / computer_office_write，零新增依赖纯 Node.js OOXML 读写 .csv/.tsv/.xlsx/.docx/.pptx，Windows 已安装 Excel 时支持 COM 公式求值与活动文档附着，消除双点 COM 泄漏并按 PID 兜底确保零后台 EXCEL.EXE 残留）；4）注入五级「协议优先、GUI 兜底」智能路由提示词，电脑控制工具扩充至 23 项（8 只读 / 15 主动）；5）新增 macOS 原生 Swift 助手源码 InsiComputerAgentMac.swift（AXUIElement + AXSecureTextField 密码防护 + Vision OCR + CoreGraphics SoM）与零编译 AppleScript/screencapture 兜底及 TCC 授权引导（说明：当前构建验证在 Windows 11 主机完成，macOS 端已通过 Mock NDJSON 协议 E2E、兜底适配器单测与 Swift 静态契约扫描，swiftc 原生编译与 TCC 真机实测待 macOS 环境补验）。此 Windows x64 安装包未签名，为可选更新。
+> Insi Code 0.6.22 稳定性与防死锁热修复补丁：1）修复 BuiltinNodeRuntime 的 run_command 在 Windows 下触发超时或 AbortSignal 时仅杀死外层 Shell、未先清理孙进程树导致管道占用永久死锁的真实缺陷（改为先 taskkill /T /F 遍历杀灭孙进程树，结束后再兜底 child.kill()，并增加 1.5s 强关 stdout/stderr 管道兜底；新增 BENCH-UNIT-5 回归单测验证零死锁零孤儿）；2）强化电脑控制提示词护栏：明确禁止通过 run_command 手写 PowerShell Excel.Application COM 脚本（须直接调用 computer_office_write(use_com=true) 以防弹窗卡死与孤立 EXCEL.EXE），并强化 Set-of-Mark computer_click_mark 优先点击与 computer_request_human_input 必须实际调用工具触发接管（勿仅纯文本提示）的指引；3）完整源码包附带第三阶段 36 题跨软件量化基准套件（benchmarks/desktopComputerUse/，含 Windows 真实夹具 36/36 Oracle 可解性自检与线上多模态 --mode live 评测运行器，硬拦截本地推理端点）。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.21.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.21/Insi-Code-Setup-0.6.21.exe)（220.20 MB）
-- **SHA-256**：`a25ae3a5ba41fb588da9d1e92474b740cdf9ad7b51dd6e626b208e1591fc31d1`
+- **直接下载**：[Insi-Code-Setup-0.6.22.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.22/Insi-Code-Setup-0.6.22.exe)（220.20 MB）
+- **SHA-256**：`86dcbb4a8f3d23ee29296560ed69bc053d7e182a0482fb78191af4a3ea45082c`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
