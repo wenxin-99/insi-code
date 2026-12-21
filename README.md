@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.17`
+## 最新版本：`v0.6.18`
 
-> Insi Code 0.6.17 修复了独立复核发现的两项高优先级缺口：1）标准调度器（TeamRunManager / MultiAgentCoordinator）自动读取、校验并向执行器下发批次断点与连续性摘要，内置默认只读执行器自动落盘完成回执，并补齐篡改/参数不匹配/非 replaySafe 拒收提示；2）跨模块冲突预检补齐 tsconfig paths 与默认别名（@/、~/、#/）解析、barrel re-export 追踪、函数签名破坏性变更检测及整合工作树增量 TypeScript 诊断拦截（合入前失败自动回滚并保留各执行器工作树），跨模块接口重构默认要求类型检查证据。此 Windows x64 安装包未签名，为可选更新。
+> Insi Code 0.6.18 全面补齐 Windows 桌面软件操控能力（双引擎 Builtin/BYOK 与 Codex 均已接入，共 15 个标准化工具）：1）新增启动本机应用/快捷方式/打开文件或 URL（computer_launch_app）、切换前置窗口（computer_focus_window）、窗口最大化/最小化/还原/移缩/温和关闭（computer_window_action）、UI Automation 控件树读取与控件级点击/设值（兼容 Win32 与 WinForms 自绘控件及密码框脱敏）、DPI 校准物理坐标点击/双击/拖拽/滚轮、Win32 Unicode SendInput 中英文与特殊符号输入（不污染剪贴板）、真实快捷键组合（computer_press_keys）及剪贴板读写；2）双屏 4K 超大图自动生成 ≤1920px JPEG 预览供视觉模型稳定看图，磁盘保留无损原图；3）新增环回审批桥接 ComputerMcpBridgeServer 与权限收紧后旧 MCP 会话自动回收，默认关闭且不随云同步开启，严格遵循只读拦截、询问弹窗确认与完全权限随时中止策略。此 Windows x64 安装包未签名，为可选更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.17.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.17/Insi-Code-Setup-0.6.17.exe)（220.09 MB）
-- **SHA-256**：`3a075d52d24c7578fd4d87d1aa2ec279abfe4fb70b5fcc170737b7dd3b7abb76`
+- **直接下载**：[Insi-Code-Setup-0.6.18.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.18/Insi-Code-Setup-0.6.18.exe)（220.12 MB）
+- **SHA-256**：`fcf3c9f88d20f4a11311c57d3f5b86db98da5b420d0567c56b42c45a5cf73810`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
