@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.15`
+## 最新版本：`v0.6.16`
 
-> Insi Code 0.6.15 改进了只读模式、本地工作区和完全权限的切换与多窗口同步。长任务中断后可核查工作区、归档或创建只读复核任务，减少重复执行。修复 Windows 上停止任务后仍可能写入迟到补丁的问题。高负载时外部进程可能延迟退出，如提示停止未确认，请先核实工作区再重试。此 Windows x64 安装包未签名。
+> Insi Code 0.6.16 改进了高负载下外部执行器进程树退出确定性（Windows taskkill 并发限流与后台确认回收）、多小时跨会话断点续扫与休眠空档隔离，以及多智能体跨模块语义契约冲突检测与可视化逐文件冲突裁决闭环（支持保留选定版本待验收、串行重排与保留现场归档）。此 Windows x64 安装包未签名。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.15.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.15/Insi-Code-Setup-0.6.15.exe)（220.07 MB）
-- **SHA-256**：`09783574edf30d49a75931a7e1d1cfeb9edf0cfd6ad9836143a1fa24b5dbf16e`
+- **直接下载**：[Insi-Code-Setup-0.6.16.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.16/Insi-Code-Setup-0.6.16.exe)（220.08 MB）
+- **SHA-256**：`b3f23f7c11b1eec5f496ed5acf28c4c711d0918fb787cc924f5b3ec0f8add9d1`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
