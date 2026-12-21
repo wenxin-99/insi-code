@@ -1,3 +1,3 @@
-1e9bca483d148281149db117839a9bd5ac74cadf82999f1efcaba6db00c7de0f  Insi-Code-Setup-0.6.27.exe
-a29e088b3cc348144a11ecdd83dc23b628a02a3e1abaa2ea58c040eef1db7f37  Insi-Code-Setup-0.6.27.exe.blockmap
-4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1  codex-engine-0.172.0-win32-x64.tar.gz
+8edc6bf8ab48d5bb6d232f06a61778402a9a474f3fb2eb37efc9c32c4cbb7bb8  Insi-Code-Setup-0.6.28.exe
+67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996  codex-engine-0.179.0-win32-x64.tar.gz
+74a0eeeb66a62c933d37f4b26e5597dbe3deeb837779c6d5c535596763aa6a0e  Insi-Code-Setup-0.6.28.exe.blockmap

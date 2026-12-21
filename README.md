@@ -2,15 +2,15 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.27`
+## 最新版本：`v0.6.28`
 
-> Insi Code 0.6.27 多子代理并发软件操作与 4 并发抗限流升级：1）统一并发锁与租约协调器（SoftwareConcurrencyCoordinator）：支持 office:file/office:com/browser:tab/desktop:gui_surface/desktop:clipboard 规范化资源键、字典序防死锁多锁获取、显式 ownerId 可重入租约与 AbortSignal 零泄漏；2）同软件并发安全：Office (.xlsx/.docx/.pptx/.csv) 按文件互斥 + 临时文件原子替换（writeFileAtomic）；Set-of-Mark 截屏帧按 sessionScopeId 彻底隔离；浏览器新增 browser_open_tab / browser_close_tab（保留 READONLY_BROWSER_TOOLS 3 项不变量）、PUT/Target.createTarget/GET 创建回退、域名白名单双向校验与按标签加锁，并修复 Edge 后台弹出 edge:// 页面导致的默认标签劫持；3）原生多子代理并发调度引擎 run_parallel_subagents：支持 parallel/phased + depends_on DAG（含环路检测）、最多 6 任务/4 并发、software_scope 最小权限收窄、禁递归 allowOrchestration=false、isolated_browser_tab 自动分配回收、exclusive_gui_lease 桌面独占租约、串行审批与 Token 汇总；4）4 并发抗限流优化：新增共享自适应 AIMD 限流协调器（LlmRateLimitPacer，回环端点零开销直通、遇 429/503/529 共享冷却与乘性降并发、连续成功加性恢复）、波次错峰启动及只读零副作用 429 单次安全重放；5）量化验证：22 套串行回归 138/138 全通（0 失败/0 跳过/零泄漏），70 题 Oracle 70/70（100%），deepseek-v4.1-flash-1214 线上实测 D7_multi_subagent 10/10（100%，45 次真实上游限流全部自愈，零泄密/零残留）。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。
+> Insi Code 0.6.28 修复 Codex 内核更新停留在 v0.172.0 的问题，并同步内置与热更新至官方 @openai/codex v0.179.0：1）升级随包内置 @openai/codex 至 v0.179.0，并同步发布独立精简热更新包 codex-engine-0.179.0-win32-x64.tar.gz（162.20 MB，免重启热切换，老版本客户端可一键升级）；2）新增官方 @openai/codex npm 通道自动发现机制：当仓库清单落后于官方稳定版时自动探测并仅接收正式稳定版（拒绝预发布版），强制要求官方 tarball 域名与 SHA-512 SRI 完整性校验，支持 package/vendor/<triple> 布局安全解包；3）加固 Windows 实机热更新稳定性：针对刚执行 400MB+ 新内核 --version 冒烟测试后可能出现的杀软/句柄 EPERM/EBUSY 瞬态锁增加退避重试，并修复发版脚本 SHA256SUMS.txt 的 .blockmap 校验和遗漏；4）设置面板不再硬编码 0.172.0 兜底文案，清晰标注官方通道与 SHA-512 校验状态；5）验证：25 套串行回归 153/153 全通（0 失败/0 跳过/零泄漏），真实 0.179.0 App Server 握手、子智能体 --strict-config 及真实 tar.gz 热更新冒烟 E2E 全通，安装包 7z 审计 MARKERS_FOUND=10/10、REAL_SECRET_HITS=0。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.27.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.27/Insi-Code-Setup-0.6.27.exe)（220.24 MB）
-- **SHA-256**：`1e9bca483d148281149db117839a9bd5ac74cadf82999f1efcaba6db00c7de0f`
-- **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
+- **直接下载**：[Insi-Code-Setup-0.6.28.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/Insi-Code-Setup-0.6.28.exe)（213.63 MB）
+- **SHA-256**：`8edc6bf8ab48d5bb6d232f06a61778402a9a474f3fb2eb37efc9c32c4cbb7bb8`
+- **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
 
