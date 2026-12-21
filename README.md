@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.18`
+## 最新版本：`v0.6.19`
 
-> Insi Code 0.6.18 全面补齐 Windows 桌面软件操控能力（双引擎 Builtin/BYOK 与 Codex 均已接入，共 15 个标准化工具）：1）新增启动本机应用/快捷方式/打开文件或 URL（computer_launch_app）、切换前置窗口（computer_focus_window）、窗口最大化/最小化/还原/移缩/温和关闭（computer_window_action）、UI Automation 控件树读取与控件级点击/设值（兼容 Win32 与 WinForms 自绘控件及密码框脱敏）、DPI 校准物理坐标点击/双击/拖拽/滚轮、Win32 Unicode SendInput 中英文与特殊符号输入（不污染剪贴板）、真实快捷键组合（computer_press_keys）及剪贴板读写；2）双屏 4K 超大图自动生成 ≤1920px JPEG 预览供视觉模型稳定看图，磁盘保留无损原图；3）新增环回审批桥接 ComputerMcpBridgeServer 与权限收紧后旧 MCP 会话自动回收，默认关闭且不随云同步开启，严格遵循只读拦截、询问弹窗确认与完全权限随时中止策略。此 Windows x64 安装包未签名，为可选更新。
+> Insi Code 0.6.19 优化长链路桌面软件操控体验（针对 XTerminal 等多步 GUI/终端任务）：1）BuiltinNodeRuntime 单轮最大工具步数由 20 提升至 60，达上限时自动发起无工具收尾总结，不再误报“模型仅输出了过程说明，未返回最终回答”；2）新增 computer_wait 工具（支持中止并默认附带最新截屏），并为输入、快捷键、点击、控件操作、聚焦与窗口动作增加 wait_ms 与 capture_screenshot 参数，一步完成操作并观察画面；3）对话上下文仅保留最近 2 张桌面截屏并自动折叠更早截图，避免请求体膨胀拖慢长任务；4）修正活动摘要中桌面操控工具的中文标签（桌面截屏/键盘输入/查看窗口/等待刷新等，不再误标为“浏览器操作”）。此 Windows x64 安装包未签名，为可选更新。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.18.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.18/Insi-Code-Setup-0.6.18.exe)（220.12 MB）
-- **SHA-256**：`fcf3c9f88d20f4a11311c57d3f5b86db98da5b420d0567c56b42c45a5cf73810`
+- **直接下载**：[Insi-Code-Setup-0.6.19.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.19/Insi-Code-Setup-0.6.19.exe)（220.12 MB）
+- **SHA-256**：`50868713d669255d25e33f0a1ab439a11993d6f83ff27577c437b5b77ee3b85c`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.172.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.5.27/codex-engine-0.172.0-win32-x64.tar.gz)（`4a42824ecc2324b47462284fd854b9bf43433ead599618612dc86e741d68dfb1`）
 
 ### 自动更新机制
