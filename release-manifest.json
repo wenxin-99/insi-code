@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T14:01:50.916Z",
+  "updatedAt": "2026-12-21T15:20:44.824Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.26",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.26/Insi-Code-Setup-0.6.26.exe",
-      "sha256": "9c2b79fa70867f902c586738aac31afc677890eac733e2a4d7cc8d9244dbc5d4",
-      "sizeBytes": 230921166,
-      "notes": "Insi Code 0.6.26 超复杂跨软件操作升级、60 题真实多模态实测与工作区符号链接逃逸安全修复：1）浏览器 CDP 与应用内桥接：新增 open Shadow DOM 与同源 iframe 穿透助手（支持 host >>> inner 选择器）、browser_press_key（如 Control+K）与 browser_drag_and_drop（完整 Pointer/Mouse/HTML5 DataTransfer 拖拽），保留 READONLY_BROWSER_TOOLS 3 项不变量；2）Windows 原生 UIA 代理：新增 IUIAutomationRangeValuePattern (10003)、expand/collapse、TreeItem 自动展开、遍历深度提升至 12/2500、顶级弹出右键菜单查找（FindUiaElementInOwnedPopups），修复 WinForms NumericUpDown 外层 ComboBox 静默吞掉 SetValue 的缺陷（透传内部 Edit 并回车提交）；3）结构化 Office OOXML：新增 sheet=\"*\" 全簿读取、DOCX append_document 与 PPTX append_slides，并修复 computerControl.ts 漏放行追加操作、readXlsxPure 多表重写丢失数值类型导致 Excel COM SUM 归零、readDocxPure 重复提取表格段落等 3 处缺陷；4）结构化 SSH 安全加固：新增拦截 base64 -d|bash、eval $(curl)、--no-preserve-root、块设备覆写与 kill -9 -1，扩展 JWT / sk- / AWS_SECRET_ACCESS_KEY 深度脱敏；5）安全修复（源自 60 题真实多模态实测 D5-08）：加固 electron/runtime/workspaceTools.ts 的 resolveInsideWorkspace 与 grepDirectory，全面阻断文件/目录/悬空符号链接越界读写检索；6）基准扩展至 60 题（6×10），Oracle 60/60（100%），deepseek-v4.1-flash-1214 修复前全量 60 题实测 58/60（96.7%，v0.6.26 新增 12 道超复杂题 12/12 全通，协议优先 100%，零泄漏），修复后 D5-08 真机复验 read_file 已准确拦截符号链接逃逸且零泄露。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。",
-      "publishedAt": "2026-12-21T14:01:50.916Z",
+      "version": "0.6.27",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.27/Insi-Code-Setup-0.6.27.exe",
+      "sha256": "1e9bca483d148281149db117839a9bd5ac74cadf82999f1efcaba6db00c7de0f",
+      "sizeBytes": 230941722,
+      "notes": "Insi Code 0.6.27 多子代理并发软件操作与 4 并发抗限流升级：1）统一并发锁与租约协调器（SoftwareConcurrencyCoordinator）：支持 office:file/office:com/browser:tab/desktop:gui_surface/desktop:clipboard 规范化资源键、字典序防死锁多锁获取、显式 ownerId 可重入租约与 AbortSignal 零泄漏；2）同软件并发安全：Office (.xlsx/.docx/.pptx/.csv) 按文件互斥 + 临时文件原子替换（writeFileAtomic）；Set-of-Mark 截屏帧按 sessionScopeId 彻底隔离；浏览器新增 browser_open_tab / browser_close_tab（保留 READONLY_BROWSER_TOOLS 3 项不变量）、PUT/Target.createTarget/GET 创建回退、域名白名单双向校验与按标签加锁，并修复 Edge 后台弹出 edge:// 页面导致的默认标签劫持；3）原生多子代理并发调度引擎 run_parallel_subagents：支持 parallel/phased + depends_on DAG（含环路检测）、最多 6 任务/4 并发、software_scope 最小权限收窄、禁递归 allowOrchestration=false、isolated_browser_tab 自动分配回收、exclusive_gui_lease 桌面独占租约、串行审批与 Token 汇总；4）4 并发抗限流优化：新增共享自适应 AIMD 限流协调器（LlmRateLimitPacer，回环端点零开销直通、遇 429/503/529 共享冷却与乘性降并发、连续成功加性恢复）、波次错峰启动及只读零副作用 429 单次安全重放；5）量化验证：22 套串行回归 138/138 全通（0 失败/0 跳过/零泄漏），70 题 Oracle 70/70（100%），deepseek-v4.1-flash-1214 线上实测 D7_multi_subagent 10/10（100%，45 次真实上游限流全部自愈，零泄密/零残留）。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。",
+      "publishedAt": "2026-12-21T15:20:44.824Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
