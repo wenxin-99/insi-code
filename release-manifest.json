@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T14:12:26.263Z",
+  "updatedAt": "2026-12-22T14:48:50.326Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.32",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.32/Insi-Code-Setup-0.6.32.exe",
-      "sha256": "9742e0de308a3ac236871ba65c256d47fc6f1e2658454cd937bec3818e2ad3de",
-      "sizeBytes": 224209519,
-      "notes": "Insi Code 0.6.32 升级按任务/交付域分轨验收、PrintWindow 离屏防遮挡与 UIPI 管理员隔离即时识别、单轮步数上限 120 及 4 项复杂 GUI 精细微操：1）按交付域分轨验收与 3D/设计产物真校验：纯 3D/设计/媒体/办公交付（及无工程清单伴生 creative_* 的驱动脚本）不再强塞 typecheck/test/build 未验证占位项，避免「待核实 / 从进度继续」假警报；混合与工程代码任务严格保留全部代码检查；artifactChecks 新增 .blend（BLENDER/gzip/zstd）、.glb、.gltf、.stl（二进制+ASCII）、.obj、.psd、.dxf、.svg 校验及 >24MiB 大文件流式头尾核验；turnDeliveryService 接通 creative_blender_exec/creative_ps_edit/creative_cad_exec 验收回执与明确输出文件捕获；2）通用安装向导与系统隔离升级：原生 InsiComputerAgent.exe 新增 PrintWindow(PW_RENDERFULLCONTENT) 离屏直捕绕过窗口遮挡（带非黑像素校验与 CopyFromScreen 回退）、OpenProcessToken/TokenElevation UIPI 管理员隔离探测与输入前立即返回 WINDOWS_UIPI_BLOCKED 止损，窗口列表标注 [管理员·受UIPI隔离]，提示词补充通用安装向导 GUI SOP（直接操界面，禁盲猜未公开静默参数）；默认 MAX_STEPS 由 60 提升至 120（联合修复保持 20），max_steps_reached 独立提示为「单轮执行步数达到上限，任务已暂停」；3）4 项通用复杂 GUI 精细微操（保持 23 工具不变）：computer_screenshot 新增 region_norm 局部无损放大精裁与 grid_overlay 0..1000 坐标网格；computer_mouse_click 新增 modifiers（ctrl/shift/alt）、hold_ms 长按与 hover_only 悬停；computer_mouse_drag 与 computer_mouse_scroll 新增 points 多点路径拖拽、modifiers（含 space 拖画布）与直返截屏/视觉差异校验；computer_inspect_ui 透出 [已勾选]/[未勾选]/[半选]/[已选中]/[已展开]/[已折叠] 与 range 值域；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：36 套回归 275/275 全通（0 失败 / 0 跳过，含真实 WinForms 复杂状态/18x18 自绘小图标精裁/悬停+Alt 长按+Shift 多点曲线拖拽+Ctrl 滚轮+零粘滞键/PrintWindow/模拟安装向导 E2E），协议哈希未变、产物校验完整、0 真实密钥命中、0 测试残留进程。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
-      "publishedAt": "2026-12-22T14:12:26.263Z",
+      "version": "0.6.33",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.33/Insi-Code-Setup-0.6.33.exe",
+      "sha256": "4e4389a14a61735e1c77852699519b0388517ee5dfaf5e38dea3e8c598f35580",
+      "sizeBytes": 224213462,
+      "notes": "Insi Code 0.6.33 打通可见 Photoshop / 专业创意软件键鼠实操闭环并修复同进程模态对话框截屏聚焦：1）可见界面实操规范：修正 computerControl 规则 0.⑤ 并新增规则 9，更新 Photoshop 档案（recommendedChannels 调整为 visual_gui 优先）与 buildCreativeSoftwareHabitsPrompt；只要用户已打开 Adobe Photoshop（或发了界面截图）并要求修图/美白/调色/教学演示，强制切到前台用键鼠与快捷键分步直观操作（Ctrl+J 复制图层 → Ctrl+M 曲线拖拽 / Ctrl+U 色相饱和度 / Ctrl+B 色彩平衡 / 顶部菜单栏），严禁私自把图片复制到磁盘写离线 Python/PIL 脚本交差；2）Photoshop 实时截图回传：creative_ps_inspect 与 creative_ps_edit（active_photoshop）自动附带实时窗口截图（imageBase64）、hwnd 与图层/色彩模式元数据，并显式提醒直接在前台分步操作；3）原生 InsiComputerAgent.exe（77,824 B，OCR=ON）修复同进程模态对话框（如 Photoshop「曲线」「色相/饱和度」「色彩平衡」、安装程序「选择文件夹」）聚焦、截屏、OCR、视觉指纹与 UIA 写值：通过 GetLastActivePopup/GW_OWNER/IsWindowEnabled 保持子对话框焦点、合并主窗与弹窗区域并跳过 PrintWindow 改用 screen_bitblt 连同对话框一并截屏标注、透出 activeChildDialog；HandleSetElementValue 补齐 FindUiaElementInOwnedPopups 兜底；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：37 套回归 278/278 全通（0 失败 / 0 跳过，含真实 WinForms 模拟 Photoshop 同进程「曲线」模态对话框 E2E 及运行中 Photoshop 2026 只读活体冒烟），协议哈希未变、0 真实密钥命中、0 测试残留进程。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
+      "publishedAt": "2026-12-22T14:48:50.326Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
