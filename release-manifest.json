@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:43:59.940Z",
+  "updatedAt": "2026-12-22T08:30:52.140Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.28",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/Insi-Code-Setup-0.6.28.exe",
-      "sha256": "8edc6bf8ab48d5bb6d232f06a61778402a9a474f3fb2eb37efc9c32c4cbb7bb8",
-      "sizeBytes": 224005992,
-      "notes": "Insi Code 0.6.28 修复 Codex 内核更新停留在 v0.172.0 的问题，并同步内置与热更新至官方 @openai/codex v0.179.0：1）升级随包内置 @openai/codex 至 v0.179.0，并同步发布独立精简热更新包 codex-engine-0.179.0-win32-x64.tar.gz（162.20 MB，免重启热切换，老版本客户端可一键升级）；2）新增官方 @openai/codex npm 通道自动发现机制：当仓库清单落后于官方稳定版时自动探测并仅接收正式稳定版（拒绝预发布版），强制要求官方 tarball 域名与 SHA-512 SRI 完整性校验，支持 package/vendor/<triple> 布局安全解包；3）加固 Windows 实机热更新稳定性：针对刚执行 400MB+ 新内核 --version 冒烟测试后可能出现的杀软/句柄 EPERM/EBUSY 瞬态锁增加退避重试，并修复发版脚本 SHA256SUMS.txt 的 .blockmap 校验和遗漏；4）设置面板不再硬编码 0.172.0 兜底文案，清晰标注官方通道与 SHA-512 校验状态；5）验证：25 套串行回归 153/153 全通（0 失败/0 跳过/零泄漏），真实 0.179.0 App Server 握手、子智能体 --strict-config 及真实 tar.gz 热更新冒烟 E2E 全通，安装包 7z 审计 MARKERS_FOUND=10/10、REAL_SECRET_HITS=0。说明：macOS 原生 swiftc 编译与 TCC 真机实测仍待 macOS 主机补验；此 Windows x64 安装包未签名，为可选更新。",
-      "publishedAt": "2026-12-21T15:43:59.940Z",
+      "version": "0.6.29",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.29/Insi-Code-Setup-0.6.29.exe",
+      "sha256": "0c702e8ace41c815bc37db88c48cb42ec392c930c66fd9b367cb30449532bc62",
+      "sizeBytes": 224081719,
+      "notes": "Insi Code 0.6.29 新增 Insi Live 全双工实时语音协同与平台按秒计费中继对接，并升级极速启动与抗外放音效干扰能力：1）新增 Insi Live 悬浮协同条（Qwen-Audio-3.1-Live Client 模式），默认走平台零解码透明 WS 计费中继（/api/code-desktop/live-voice/ws，🐟币滚动预占与实时计费条，支持切换 BYOK，平台 SK 永不下发客户端），挂断自动同步余额；2）语音链路加固：无会话自动新建/绑定线程并支持中文「新建对话」意图、ASR 原话专有名词确定性纠偏、后台真实结果摘要口播、重复派发 5s 去重与运行中自动转向、以及 computer_launch_app 后 4.5s 自动屏蔽开屏欢迎音效（如「哈喽酷狗」）；3）原生桌面操控升级：InsiComputerAgent.exe 优先匹配桌面/公共桌面快捷方式与最短名、新增防整盘慢扫极速启动策略及完成免多余截屏规则、WDA_EXCLUDEFROMCAPTURE 只标不点屏幕指引 HUD 与物理鼠标急停；4）极速模式针对 DeepSeek-V4/V4.1 BYOK 直传零思考参数（effort: \"none\" / thinking: disabled）；5）沿用内置与热更新 Codex 内核 v0.179.0；验证：26 套回归 165/165 全通（0 失败/0 跳过），主进程标记 7/7、零密钥泄露，配套 Web 增量包 Web-V10.4-live-billing（16 文件零重叠、零数据库迁移）。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
+      "publishedAt": "2026-12-22T08:30:52.140Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
