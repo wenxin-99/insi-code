@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T08:30:52.140Z",
+  "updatedAt": "2026-12-22T11:12:17.807Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.29",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.29/Insi-Code-Setup-0.6.29.exe",
-      "sha256": "0c702e8ace41c815bc37db88c48cb42ec392c930c66fd9b367cb30449532bc62",
-      "sizeBytes": 224081719,
-      "notes": "Insi Code 0.6.29 新增 Insi Live 全双工实时语音协同与平台按秒计费中继对接，并升级极速启动与抗外放音效干扰能力：1）新增 Insi Live 悬浮协同条（Qwen-Audio-3.1-Live Client 模式），默认走平台零解码透明 WS 计费中继（/api/code-desktop/live-voice/ws，🐟币滚动预占与实时计费条，支持切换 BYOK，平台 SK 永不下发客户端），挂断自动同步余额；2）语音链路加固：无会话自动新建/绑定线程并支持中文「新建对话」意图、ASR 原话专有名词确定性纠偏、后台真实结果摘要口播、重复派发 5s 去重与运行中自动转向、以及 computer_launch_app 后 4.5s 自动屏蔽开屏欢迎音效（如「哈喽酷狗」）；3）原生桌面操控升级：InsiComputerAgent.exe 优先匹配桌面/公共桌面快捷方式与最短名、新增防整盘慢扫极速启动策略及完成免多余截屏规则、WDA_EXCLUDEFROMCAPTURE 只标不点屏幕指引 HUD 与物理鼠标急停；4）极速模式针对 DeepSeek-V4/V4.1 BYOK 直传零思考参数（effort: \"none\" / thinking: disabled）；5）沿用内置与热更新 Codex 内核 v0.179.0；验证：26 套回归 165/165 全通（0 失败/0 跳过），主进程标记 7/7、零密钥泄露，配套 Web 增量包 Web-V10.4-live-billing（16 文件零重叠、零数据库迁移）。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
-      "publishedAt": "2026-12-22T08:30:52.140Z",
+      "version": "0.6.30",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.30/Insi-Code-Setup-0.6.30.exe",
+      "sha256": "2b5efc5614e14ad77c1b71570182ef41a2e7c00ac3cf1dc63e5571043fc9b975",
+      "sizeBytes": 224187152,
+      "notes": "Insi Code 0.6.30 新增阶段一（Live 视觉游戏教练 / 实时查攻略陪聊 / 单机回合制闭环）与阶段二（insi_creative 专业创意/PS/3D/CAD 协议直控引擎），并完成微软商店版 Blender 5.3.1 真实 3D 建模实测修复：1）阶段一 Live 视觉游戏教练：新增只看不点教练模式（多屏归一化指向标、低频可选看屏巡检与感知指纹防重帧、实时联网查攻略陪聊、Ctrl+Shift+G 全局快捷键）、受保护竞技/反作弊游戏硬护栏（自动拦截输入并降级为只读教练）及单机回合制视觉闭环自动操作（卡死连招护栏与敏感存档/付费弹窗暂停）；2）阶段二 insi_creative 协议直控引擎：新增 8 工具（4 只读 + 4 写）与 14 套主流软件画像，覆盖 Adobe Photoshop（COM+JSX suspendHistory 单步撤销与离线 Python PIL/PSD 管线）、Blender（live_bridge 实时桥 / headless / python_mesh 与 5.x STL/GLB/OBJ 导出及四视角渲染）、AutoCAD（COM UndoMark 与离线 DXF R12+蓝图渲染），全链路工作区 realpath 沙箱与静态安全校验，双运行时 Builtin + Codex MCP 统一接入；3）真实 Blender 5.3.1 实测回修：原生识别微软商店 WindowsApps\\blender-launcher.exe 执行别名（lstatSync）、分离式启动原子哨兵 JSON 轮询、跨版本 bpy.ops.wm.stl_export 优先导出、四视角自动取景忽略 Studio_Floor* 地板、支持 open_in_blender 实时打开，以及收紧安全正则避免误杀 3D 术语 socket；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：31 套串行回归 192/192 全通（0 失败/0 跳过），零残留进程、协议哈希未变、main.cjs 标记 9/9、密钥扫描 0 命中。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
+      "publishedAt": "2026-12-22T11:12:17.807Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
