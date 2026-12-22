@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:57:37.242Z",
+  "updatedAt": "2026-12-22T14:12:26.263Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.31",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.31/Insi-Code-Setup-0.6.31.exe",
-      "sha256": "a48a8784ad6bb13e9b8075161d9d2f0d99a3b65b46d763917707b52d1ac8b920",
-      "sizeBytes": 224198270,
-      "notes": "Insi Code 0.6.31 重构 Insi Live 右侧第三栏语音面板并升级 Blender 免配置可见实时视口直控：1）全新 Insi Live 右侧第三栏语音面板：与 Diff / 产物同级可拖拽调宽（默认 380px，独立记忆宽度）、遵循浅色/深色双主题，彻底移除中栏顶部深色横条；收起面板不中断通话并自动变为顶栏「Live 通话中 · MM:SS」胶囊；全面清理协议模式名与生硬缩写（改为「正在听你说」「回复中」「已静音」「看一眼屏幕」「发送」等自然中文）；新增音频响应动态声波、多轮流式去重对话气泡、仅运行中显示的任务进度卡、挂断结算卡及内嵌高风险人工确认卡；2）Blender 免配置可见实时视口直控升级：creative_blender_exec(mode=\"auto\" / \"live_bridge\") 检测到本机 Blender 后会自动选择空闲回环端口并打开可见 Blender GUI 窗口接通认证实时桥（免手动装插件），支持 3~5 步可见分阶段建模、reset_scene（不掉桥）、viewport_shading（默认 MATERIAL）、focus_object + viewport_angle 局部拉近聚焦修复、interaction_mode 切换、每步 Ctrl+Z 撤销点、redraw_timer 即时刷新、render.opengl 高速实时视口截图、同一活体窗口直接保存/导出 .blend/.glb/.stl/.obj；新增工作区沙箱 script_path（避免 exec(open(...)) 误拦截）、修复中文版 Blender BSDF_PRINCIPLED 节点按 type 查找兼容，并升级提示词禁止多余 where blender / 后台反复盲跑 / 冗余 creative_ps_inspect / RenderEngine.__subclasses__()；3）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：33 套串行回归 199/199 全通（0 失败/0 跳过），协议哈希未变、产物标记 10/10、密钥扫描 0 命中，真实微软商店版 Blender 5.3.1 可见实时视口双阶段实测通过（首步自动弹窗建模 6.47s，第二步同窗口聚焦改材质 0.625s）。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
-      "publishedAt": "2026-12-22T12:57:37.242Z",
+      "version": "0.6.32",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.32/Insi-Code-Setup-0.6.32.exe",
+      "sha256": "9742e0de308a3ac236871ba65c256d47fc6f1e2658454cd937bec3818e2ad3de",
+      "sizeBytes": 224209519,
+      "notes": "Insi Code 0.6.32 升级按任务/交付域分轨验收、PrintWindow 离屏防遮挡与 UIPI 管理员隔离即时识别、单轮步数上限 120 及 4 项复杂 GUI 精细微操：1）按交付域分轨验收与 3D/设计产物真校验：纯 3D/设计/媒体/办公交付（及无工程清单伴生 creative_* 的驱动脚本）不再强塞 typecheck/test/build 未验证占位项，避免「待核实 / 从进度继续」假警报；混合与工程代码任务严格保留全部代码检查；artifactChecks 新增 .blend（BLENDER/gzip/zstd）、.glb、.gltf、.stl（二进制+ASCII）、.obj、.psd、.dxf、.svg 校验及 >24MiB 大文件流式头尾核验；turnDeliveryService 接通 creative_blender_exec/creative_ps_edit/creative_cad_exec 验收回执与明确输出文件捕获；2）通用安装向导与系统隔离升级：原生 InsiComputerAgent.exe 新增 PrintWindow(PW_RENDERFULLCONTENT) 离屏直捕绕过窗口遮挡（带非黑像素校验与 CopyFromScreen 回退）、OpenProcessToken/TokenElevation UIPI 管理员隔离探测与输入前立即返回 WINDOWS_UIPI_BLOCKED 止损，窗口列表标注 [管理员·受UIPI隔离]，提示词补充通用安装向导 GUI SOP（直接操界面，禁盲猜未公开静默参数）；默认 MAX_STEPS 由 60 提升至 120（联合修复保持 20），max_steps_reached 独立提示为「单轮执行步数达到上限，任务已暂停」；3）4 项通用复杂 GUI 精细微操（保持 23 工具不变）：computer_screenshot 新增 region_norm 局部无损放大精裁与 grid_overlay 0..1000 坐标网格；computer_mouse_click 新增 modifiers（ctrl/shift/alt）、hold_ms 长按与 hover_only 悬停；computer_mouse_drag 与 computer_mouse_scroll 新增 points 多点路径拖拽、modifiers（含 space 拖画布）与直返截屏/视觉差异校验；computer_inspect_ui 透出 [已勾选]/[未勾选]/[半选]/[已选中]/[已展开]/[已折叠] 与 range 值域；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：36 套回归 275/275 全通（0 失败 / 0 跳过，含真实 WinForms 复杂状态/18x18 自绘小图标精裁/悬停+Alt 长按+Shift 多点曲线拖拽+Ctrl 滚轮+零粘滞键/PrintWindow/模拟安装向导 E2E），协议哈希未变、产物校验完整、0 真实密钥命中、0 测试残留进程。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
+      "publishedAt": "2026-12-22T14:12:26.263Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
