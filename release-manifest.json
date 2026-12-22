@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T14:48:50.326Z",
+  "updatedAt": "2026-12-22T15:40:07.169Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.33",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.33/Insi-Code-Setup-0.6.33.exe",
-      "sha256": "4e4389a14a61735e1c77852699519b0388517ee5dfaf5e38dea3e8c598f35580",
-      "sizeBytes": 224213462,
-      "notes": "Insi Code 0.6.33 打通可见 Photoshop / 专业创意软件键鼠实操闭环并修复同进程模态对话框截屏聚焦：1）可见界面实操规范：修正 computerControl 规则 0.⑤ 并新增规则 9，更新 Photoshop 档案（recommendedChannels 调整为 visual_gui 优先）与 buildCreativeSoftwareHabitsPrompt；只要用户已打开 Adobe Photoshop（或发了界面截图）并要求修图/美白/调色/教学演示，强制切到前台用键鼠与快捷键分步直观操作（Ctrl+J 复制图层 → Ctrl+M 曲线拖拽 / Ctrl+U 色相饱和度 / Ctrl+B 色彩平衡 / 顶部菜单栏），严禁私自把图片复制到磁盘写离线 Python/PIL 脚本交差；2）Photoshop 实时截图回传：creative_ps_inspect 与 creative_ps_edit（active_photoshop）自动附带实时窗口截图（imageBase64）、hwnd 与图层/色彩模式元数据，并显式提醒直接在前台分步操作；3）原生 InsiComputerAgent.exe（77,824 B，OCR=ON）修复同进程模态对话框（如 Photoshop「曲线」「色相/饱和度」「色彩平衡」、安装程序「选择文件夹」）聚焦、截屏、OCR、视觉指纹与 UIA 写值：通过 GetLastActivePopup/GW_OWNER/IsWindowEnabled 保持子对话框焦点、合并主窗与弹窗区域并跳过 PrintWindow 改用 screen_bitblt 连同对话框一并截屏标注、透出 activeChildDialog；HandleSetElementValue 补齐 FindUiaElementInOwnedPopups 兜底；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：37 套回归 278/278 全通（0 失败 / 0 跳过，含真实 WinForms 模拟 Photoshop 同进程「曲线」模态对话框 E2E 及运行中 Photoshop 2026 只读活体冒烟），协议哈希未变、0 真实密钥命中、0 测试残留进程。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。",
-      "publishedAt": "2026-12-22T14:48:50.326Z",
+      "version": "0.6.34",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.34/Insi-Code-Setup-0.6.34.exe",
+      "sha256": "236a0c2ecce22dab694df45c8867fcf4bf17316d0ae9afff9a114ba244535736",
+      "sizeBytes": 224222576,
+      "notes": "1) 完全权限非敏感接管拦截与 UI 按钮修正：isGenuineSensitiveHandoffReason 拦截 photoshop_dialog_unresponsive / ui_stuck / click_failed / menu_closed 等非敏感接管，保留密码、验证码、2FA、登录、支付、UAC/UIPI；computer:handoff 按钮改为「取消」/「已完成，继续」，系统提权/受保护窗口独立标题。2) 物理点击/拖拽越界预警：CheckPointAgainstTargetWindow 取主窗/同进程模态弹窗/打开菜单并集边界，返回 [坐标越界警告] 并引导改用 coord_space=\"normalized\" + frame_id；creative_ps_inspect 与规则 9 引导传 { hwnd } 或 { process_name: \"Photoshop\" }。3) 多级与 3 级深色自绘级联菜单专项加固（InsiComputerAgent.exe 93,184 B，OCR=ON）：ExtraMenuLoopDetector 全类名及无标题置顶弹出窗保活、2px 水平微移悬停触发、逐层最顶层优先 SoM 标注（menuLevel=0）、父窗 UIA 深度 10/260 兼容 WinForms ToolStripDropDownMenu、2x 反色对比度增强 OCR + 未识别行紧缩 4x 横向平铺批量救援找回 2 字中文短菜单项、整帧 normCenter 修正。4) SSE 纯心跳空转超时与断连自动重试：callChatCompletionStream 仅在收到有效内容/工具/usage/[DONE] 时重置空闲计时器（避免 : keepalive 挂死 5 分钟）；未产出内容前对瞬时 fetch failed 或超时自动退避重试。5) 沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz）。6) 验证：39 套回归 291/291 全通（0 失败 / 0 跳过，含 3 级深色自绘菜单 E2E、原生 WinForms 级联菜单 E2E、越界预警 E2E、非敏感接管门禁、纯心跳空转与 fetch failed 重试、模拟 Photoshop 曲线弹窗 E2E 及运行中 Photoshop 只读冒烟），协议哈希未变、0 真实密钥命中、0 测试残留进程。Windows x64 安装包未签名、可选更新；macOS 真机 TCC/swiftc 待补验。",
+      "publishedAt": "2026-12-22T15:40:07.169Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
