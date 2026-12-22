@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.30`
+## 最新版本：`v0.6.31`
 
-> Insi Code 0.6.30 新增阶段一（Live 视觉游戏教练 / 实时查攻略陪聊 / 单机回合制闭环）与阶段二（insi_creative 专业创意/PS/3D/CAD 协议直控引擎），并完成微软商店版 Blender 5.3.1 真实 3D 建模实测修复：1）阶段一 Live 视觉游戏教练：新增只看不点教练模式（多屏归一化指向标、低频可选看屏巡检与感知指纹防重帧、实时联网查攻略陪聊、Ctrl+Shift+G 全局快捷键）、受保护竞技/反作弊游戏硬护栏（自动拦截输入并降级为只读教练）及单机回合制视觉闭环自动操作（卡死连招护栏与敏感存档/付费弹窗暂停）；2）阶段二 insi_creative 协议直控引擎：新增 8 工具（4 只读 + 4 写）与 14 套主流软件画像，覆盖 Adobe Photoshop（COM+JSX suspendHistory 单步撤销与离线 Python PIL/PSD 管线）、Blender（live_bridge 实时桥 / headless / python_mesh 与 5.x STL/GLB/OBJ 导出及四视角渲染）、AutoCAD（COM UndoMark 与离线 DXF R12+蓝图渲染），全链路工作区 realpath 沙箱与静态安全校验，双运行时 Builtin + Codex MCP 统一接入；3）真实 Blender 5.3.1 实测回修：原生识别微软商店 WindowsApps\blender-launcher.exe 执行别名（lstatSync）、分离式启动原子哨兵 JSON 轮询、跨版本 bpy.ops.wm.stl_export 优先导出、四视角自动取景忽略 Studio_Floor* 地板、支持 open_in_blender 实时打开，以及收紧安全正则避免误杀 3D 术语 socket；4）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：31 套串行回归 192/192 全通（0 失败/0 跳过），零残留进程、协议哈希未变、main.cjs 标记 9/9、密钥扫描 0 命中。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。
+> Insi Code 0.6.31 重构 Insi Live 右侧第三栏语音面板并升级 Blender 免配置可见实时视口直控：1）全新 Insi Live 右侧第三栏语音面板：与 Diff / 产物同级可拖拽调宽（默认 380px，独立记忆宽度）、遵循浅色/深色双主题，彻底移除中栏顶部深色横条；收起面板不中断通话并自动变为顶栏「Live 通话中 · MM:SS」胶囊；全面清理协议模式名与生硬缩写（改为「正在听你说」「回复中」「已静音」「看一眼屏幕」「发送」等自然中文）；新增音频响应动态声波、多轮流式去重对话气泡、仅运行中显示的任务进度卡、挂断结算卡及内嵌高风险人工确认卡；2）Blender 免配置可见实时视口直控升级：creative_blender_exec(mode="auto" / "live_bridge") 检测到本机 Blender 后会自动选择空闲回环端口并打开可见 Blender GUI 窗口接通认证实时桥（免手动装插件），支持 3~5 步可见分阶段建模、reset_scene（不掉桥）、viewport_shading（默认 MATERIAL）、focus_object + viewport_angle 局部拉近聚焦修复、interaction_mode 切换、每步 Ctrl+Z 撤销点、redraw_timer 即时刷新、render.opengl 高速实时视口截图、同一活体窗口直接保存/导出 .blend/.glb/.stl/.obj；新增工作区沙箱 script_path（避免 exec(open(...)) 误拦截）、修复中文版 Blender BSDF_PRINCIPLED 节点按 type 查找兼容，并升级提示词禁止多余 where blender / 后台反复盲跑 / 冗余 creative_ps_inspect / RenderEngine.__subclasses__()；3）沿用内置与热更新 Codex 内核 v0.179.0（复用 v0.6.28 tar.gz 资源）；验证：33 套串行回归 199/199 全通（0 失败/0 跳过），协议哈希未变、产物标记 10/10、密钥扫描 0 命中，真实微软商店版 Blender 5.3.1 可见实时视口双阶段实测通过（首步自动弹窗建模 6.47s，第二步同窗口聚焦改材质 0.625s）。说明：Windows x64 安装包未签名，为可选更新；macOS 原生构建与真机 TCC 仍待 macOS 主机补验。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.30.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.30/Insi-Code-Setup-0.6.30.exe)（213.80 MB）
-- **SHA-256**：`2b5efc5614e14ad77c1b71570182ef41a2e7c00ac3cf1dc63e5571043fc9b975`
+- **直接下载**：[Insi-Code-Setup-0.6.31.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.31/Insi-Code-Setup-0.6.31.exe)（213.81 MB）
+- **SHA-256**：`a48a8784ad6bb13e9b8075161d9d2f0d99a3b65b46d763917707b52d1ac8b920`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
