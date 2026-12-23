@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:10:50.867Z",
+  "updatedAt": "2026-12-23T10:05:05.217Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.38",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.38/Insi-Code-Setup-0.6.38.exe",
-      "sha256": "9255ad71b2cc53c1db15e1242da0ccf7bcf9e41b5372e1a3a0cb1e7601bd1ce8",
-      "sizeBytes": 224342402,
-      "notes": "Insi Code v0.6.38 修复关闭主窗口后再次打开报 TypeError: Object has been destroyed 崩溃问题：1) 主窗口 closed 时立即清空 mainWindow 引用、销毁隐藏的电脑控制 HUD/屏幕引导浮层窗口并在 Windows/Linux 正常退出进程，杜绝后台僵尸残留；2) second-instance 与 activate 统一经安全生命周期控制器校验 isDestroyed/isQuitting，窗口已销毁时自动重建而不再崩溃；3) ComputerHudOverlay 销毁后增加防重入守卫，防止退出阶段重建隐藏窗口；4) 同步加固权限回调与右键菜单的 isDestroyed 检查并新增窗口生命周期回归测试。",
-      "publishedAt": "2026-12-23T08:10:50.867Z",
+      "version": "0.6.39",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.39/Insi-Code-Setup-0.6.39.exe",
+      "sha256": "92ebcc0e7d49b413799aca37edb09415ad976fe905f2463439882a034a3c9f02",
+      "sizeBytes": 224359499,
+      "notes": "Insi Code v0.6.39 完成独立复核三阶段全量加固：1) 主窗口与 HUD 生命周期并发/关闭竞态及多轮连续无视觉变化熔断加固；2) 多智能体真实输入指纹校验、紧凑工具输出保留退出码与首个关键报错、FFmpeg 能力探测与临时文件原子校验替换保护旧成片及孤立中断检测；3) 语音实时计费保序与结算终态不可变（迟到 tick 不覆盖、断线待核实、重复结算幂等）；4) Codex 内核热更新强制校验包元数据与实测版本一致、超时/目录占用/指针失败自动回滚及四版本可核对面板；5) 陌生 Monorepo 工作区自动识别与共享契约单写入者依赖排序、权限回归测试工厂恢复及 Builtin/Codex/BYOK 三路径权限矩阵验证；6) 恢复卡、视频 6 态交付卡（仅验证成片开放打开成片）、语音预估/待结算/已结算/退款与更新面板可核对体验升级。",
+      "publishedAt": "2026-12-23T10:05:05.217Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
