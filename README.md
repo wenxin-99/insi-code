@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.37`
+## 最新版本：`v0.6.38`
 
-> Insi Code v0.6.37 完成第一梯队编排器 6 项核心调优：1) 意图感知能力路由与动态工具/提示词瘦身（纯编程上下文体积立减 81.1%，支持 activate_capability_domain 按需激活且保持系统前缀不可变，兼容直接调用自动激活）；2) Anthropic 全协议 Prompt Caching（system/tools/user 自动 ephemeral 断点 + 400/422 不兼容代理自动无感回退）；3) 只读工具安全批量并发执行（最多 6 路并发并严格保序回填，写操作保持串行）；4) 长程历史工具观察滚动摘要压缩（保留最新 8 条原文，早期超长输出压至 ≤480 字并保持配对完整）；5) 通用死循环与 GUI 无进展熔断（连续同参失败 3 次纠偏/6 次干净熔断，GUI 连续无变化 4 次纠偏/8 次熔断）；6) 多子代理新增 creative / video 最小权限域、6 项创意/视频只读重试白名单及 timeline.json 工程级并发互斥锁。
+> Insi Code v0.6.38 修复关闭主窗口后再次打开报 TypeError: Object has been destroyed 崩溃问题：1) 主窗口 closed 时立即清空 mainWindow 引用、销毁隐藏的电脑控制 HUD/屏幕引导浮层窗口并在 Windows/Linux 正常退出进程，杜绝后台僵尸残留；2) second-instance 与 activate 统一经安全生命周期控制器校验 isDestroyed/isQuitting，窗口已销毁时自动重建而不再崩溃；3) ComputerHudOverlay 销毁后增加防重入守卫，防止退出阶段重建隐藏窗口；4) 同步加固权限回调与右键菜单的 isDestroyed 检查并新增窗口生命周期回归测试。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.37.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.37/Insi-Code-Setup-0.6.37.exe)（213.95 MB）
-- **SHA-256**：`84582d408a7a50640649b9bd6939ed667e3cd645fa0a1e440f3034964f13c798`
+- **直接下载**：[Insi-Code-Setup-0.6.38.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.38/Insi-Code-Setup-0.6.38.exe)（213.95 MB）
+- **SHA-256**：`9255ad71b2cc53c1db15e1242da0ccf7bcf9e41b5372e1a3a0cb1e7601bd1ce8`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
