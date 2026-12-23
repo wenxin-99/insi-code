@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:05:05.217Z",
+  "updatedAt": "2026-12-23T11:34:53.133Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.39",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.39/Insi-Code-Setup-0.6.39.exe",
-      "sha256": "92ebcc0e7d49b413799aca37edb09415ad976fe905f2463439882a034a3c9f02",
-      "sizeBytes": 224359499,
-      "notes": "Insi Code v0.6.39 完成独立复核三阶段全量加固：1) 主窗口与 HUD 生命周期并发/关闭竞态及多轮连续无视觉变化熔断加固；2) 多智能体真实输入指纹校验、紧凑工具输出保留退出码与首个关键报错、FFmpeg 能力探测与临时文件原子校验替换保护旧成片及孤立中断检测；3) 语音实时计费保序与结算终态不可变（迟到 tick 不覆盖、断线待核实、重复结算幂等）；4) Codex 内核热更新强制校验包元数据与实测版本一致、超时/目录占用/指针失败自动回滚及四版本可核对面板；5) 陌生 Monorepo 工作区自动识别与共享契约单写入者依赖排序、权限回归测试工厂恢复及 Builtin/Codex/BYOK 三路径权限矩阵验证；6) 恢复卡、视频 6 态交付卡（仅验证成片开放打开成片）、语音预估/待结算/已结算/退款与更新面板可核对体验升级。",
-      "publishedAt": "2026-12-23T10:05:05.217Z",
+      "version": "0.6.40",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.40/Insi-Code-Setup-0.6.40.exe",
+      "sha256": "47b01cd4edc1ede50b930a3670cb8163c56aa08f3360bbc1a52fc572cbb28b6b",
+      "sizeBytes": 224371673,
+      "notes": "Insi Code v0.6.40 完成两轮独立复核核心加固：1) 多智能体输入扫描覆盖完整性与跨节点实时复核（超 5,000 文件/64 MiB 预算/读取异常/扫描中途变更拒绝复用旧断点，取消跨节点陈旧扫描缓存）；2) 默认执行器持久化确认门禁与连续游标、完整参数稳定单元标识（read_file 区分行区间、接入 list_files、查询哈希不落盘敏感原文）及工具级/行级续跑文案分离；3) 恢复卡与调度器统一上游规范输入规格判定，新增 no_checkpoint 态，严格区分条目数与批次数并接入真实父组件核验流；4) Windows 中文路径默认 GBK 环境 FFmpeg 发现加固、临时成片时长容差/音轨/完整解码校验保护旧片、后台渲染保持 running 及导出溯源台账防止旧片重检误获新工程修订号与多项目并行隔离；5) 恢复 p2s* 权限与结算测试依赖并消除 v0635 测试进程自然退出挂起。",
+      "publishedAt": "2026-12-23T11:34:53.133Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
