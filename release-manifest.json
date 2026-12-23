@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:32:58.635Z",
+  "updatedAt": "2026-12-23T06:58:07.996Z",
   "repository": "wenxin-99/insi-code",
   "app": {
     "win32-x64": {
-      "version": "0.6.36",
-      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.36/Insi-Code-Setup-0.6.36.exe",
-      "sha256": "4ba271e6894a6aa6d0bbdce16240ae0fb5773859e3afd0c4acee5bc86d77f26e",
-      "sizeBytes": 224332652,
-      "notes": "Insi Code v0.6.36 新增通用长程视频剪辑编排引擎（insi_video 4 工具）：支持 FFmpeg 自动探测/雪碧图/切点/静音/节拍分析、多后端语音转写（Insi 云端分片 ASR / OpenAI 兼容自动分片 / 本地 Whisper / SRT 导入）与中英文口癖及 NG 重录自动剔除文稿粗剪、字幕精确重映射、运镜关键帧、多层画中画/B-roll 与章节卡/字幕条渲染、自动黑场/冻结/音量/工程交叉质检，以及一键导出 FCPXML v1.10 / CMX 3600 EDL / SRT·ASS·VTT / 剪映草稿（含画中画缩放位置）/ DaVinci Resolve Python / Premiere Pro ES3 ExtendScript。同步补齐主轨快定位与静图支持、前端活动卡中文标签、交付抽屉多文件提取及保留 MCP 名称护栏。",
-      "publishedAt": "2026-12-23T06:32:58.635Z",
+      "version": "0.6.37",
+      "url": "https://github.com/wenxin-99/insi-code/releases/download/v0.6.37/Insi-Code-Setup-0.6.37.exe",
+      "sha256": "84582d408a7a50640649b9bd6939ed667e3cd645fa0a1e440f3034964f13c798",
+      "sizeBytes": 224341723,
+      "notes": "Insi Code v0.6.37 完成第一梯队编排器 6 项核心调优：1) 意图感知能力路由与动态工具/提示词瘦身（纯编程上下文体积立减 81.1%，支持 activate_capability_domain 按需激活且保持系统前缀不可变，兼容直接调用自动激活）；2) Anthropic 全协议 Prompt Caching（system/tools/user 自动 ephemeral 断点 + 400/422 不兼容代理自动无感回退）；3) 只读工具安全批量并发执行（最多 6 路并发并严格保序回填，写操作保持串行）；4) 长程历史工具观察滚动摘要压缩（保留最新 8 条原文，早期超长输出压至 ≤480 字并保持配对完整）；5) 通用死循环与 GUI 无进展熔断（连续同参失败 3 次纠偏/6 次干净熔断，GUI 连续无变化 4 次纠偏/8 次熔断）；6) 多子代理新增 creative / video 最小权限域、6 项创意/视频只读重试白名单及 timeline.json 工程级并发互斥锁。",
+      "publishedAt": "2026-12-23T06:58:07.996Z",
       "mandatory": false,
       "format": "nsis-exe"
     }
