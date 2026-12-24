@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.44`
+## 最新版本：`v0.6.45`
 
-> Insi Code v0.6.44 新增四季与主要节日定时氛围引擎及趣味交互：1) 纯本地公/农历与节气自动调度（2000–2099），节日到来自动开启对应氛围（除夕烟花、春节、元宵、情人节、清明/谷雨、端午、七夕、中秋、圣诞、跨年/元旦），无节日按当前季节自动替换并按时区修正南北半球；2) 写实冬雪/圣诞 5 种离屏预渲染雪花精灵、4 层景深与多谐波阵风，深色模式冰霜白提亮，对话态两侧丰盈飘雪、正文列柔和降噪；3) 支持雪花在输入框上沿与底角渐进堆积，中慢速左右滑动推雪滚雪球并升级为迷你雪人（圣诞雪人带红白圣诞帽），快扫扬雪震散，聚焦打字暖气融雪，双击上沿抖落；4) 其他四季与节日均配备轻量非侵入式微互动（樱花簇、落叶堆、萤火聚拢、福饰/烟花、天灯、露珠涟漪、竹叶粽子船、星轨流星、桂花玉兔、香槟气泡）；5) Canvas 严格隔离在聊天主区域内（pointer-events: none、React.lazy 按需分包），支持 prefers-reduced-motion、后台暂停与低帧率自动降密，可在「设置 → 外观 → 季节与节日氛围」切换自动/仅主要节日/关闭。
+> Insi Code v0.6.45 重点优化四季与节日氛围引擎在低配硬件与高刷高分屏下的丝滑性能：1) 新增 high / balanced / eco 三档硬件自适应与运行时滞后升降档（依据 CPU 核心数、内存、Save-Data 与视口面积自动匹配上限 DPR 1.5/1.25/1.0、帧率上限 60/48/30fps 与粒子密度 1.0/0.78/0.55，连续 >=1500ms 慢帧平滑降档，连续 >=8000ms 快帧恢复且不超过硬件初始上限）；2) 移除每帧 ctx.shadowBlur，改用偏移柔和阴影与离屏积雪缓存（groundCache / inputCache，按档位 85/100/140ms 节流重绘并在主题切换时立即刷新）；3) 预渲染 glint / goldStar / firefly 离屏精灵消除每帧渐变分配，非旋转雪花跳过 save/restore，采用 resetParticle 原地复用减少 GC，光标排斥改用 distSq 避免逐粒子开方；4) pointermove 零布局/DOM 查询且过滤 <1.5px 微抖，MutationObserver 改为 200ms 防抖，Canvas 启用 contain: strict 与 will-change: transform，窗口失焦自动降至 12fps（eco 档直接暂停）。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.44.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.44/Insi-Code-Setup-0.6.44.exe)（214.01 MB）
-- **SHA-256**：`e59c7052425227ffa05be260b8bb0cb0b8b464ece7622dbbd76ef3a3febac798`
+- **直接下载**：[Insi-Code-Setup-0.6.45.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.45/Insi-Code-Setup-0.6.45.exe)（214.01 MB）
+- **SHA-256**：`26d0c1cc4b4fde1b91d4a4494f3ac8eab289136cdd284d9af7a5354e70ce6f09`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
