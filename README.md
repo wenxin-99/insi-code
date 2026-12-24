@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.41`
+## 最新版本：`v0.6.42`
 
-> Insi Code v0.6.41 完成多轮独立复核闭环加固与体验优化：1) 聊天附件选择器默认显示所有文件（保留分类筛选）；2) 视频工程历史与交付全面加固（隔离同目录/复制/移走副本版本父链防串档、统一重复版本正文冲突检测、强制 irBodyDigestVersion=2 摘要校验、拦截歧义旧共享历史回退、快照提交前完整回读与未提交快照标记隔离及轮换配额保护、工程缺失或损坏时禁止旧成片误标可交付）；3) 默认只读执行器跨重启断点完整性闭环（派发前持久登记阻断无记录执行、保留尾项缺口、node_finalize 落盘核验与回读恢复、支持全量重读复核清除不确定标记并在部分重读/输入漂移/中途崩溃时保持锁定）；4) 并发窗口测试与回归套件稳定性加固。
+> Insi Code v0.6.42 落地 Codex 极简交织式执行流界面并优化排版体验：1) 新增有序 timeline 片段与 turnDurationMs 记录（完全兼容历史消息），在对话流内按「用时 X分钟 Y秒 ⌄ → 过程短句与单行聚合工具行交替 → 终态结论与交付物常驻折叠外」呈现；2) 无边框单行聚合工具行与左侧细线缩进明细（如「已运行 25 条命令」「已编辑 1 个文件、执行 Blender 1 次、运行 1 条命令」），保持右侧文件一键预览与视频任务质检卡片常驻；3) 全面中文化 creative_* 创作工具标签并精简思考字数显示（如 68.3k 字）；4) 修复「回到底部」悬浮按钮压字问题（右停靠并增加滚动底部留白）。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.41.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.41/Insi-Code-Setup-0.6.41.exe)（214.00 MB）
-- **SHA-256**：`c194306ca2b088a1f88d0f54d6da903a90ad45a081ea0b107a8bff75b4024a79`
+- **直接下载**：[Insi-Code-Setup-0.6.42.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.42/Insi-Code-Setup-0.6.42.exe)（214.00 MB）
+- **SHA-256**：`bfa5259cdd815f65bc97172660a152c2edfe04e4eed3d2556fd56ae7c898d6a4`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
