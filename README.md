@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.48`
+## 最新版本：`v0.6.49`
 
-> Insi Code v0.6.48 优化执行过程实时反馈与文件改动可读性：1) 修复长命令静默运行期间「正在执行 · 用时 X秒」卡在上一已完成步骤耗时的问题，实时计时包含首轮思考与当前运行中命令耗时并通过独立 1 秒轻量组件平滑跳动（零重绘正文与工具列表，同步适配 10 语显示）；2) 文件编辑条目全链路接入真实增删行数统计（+N 翠绿 / -M 玫红，覆盖 Builtin、Codex App Server、Codex Exec 与唯一编辑 turnDiff 安全回退，无改动或二进制文件不显示）；3) 为执行流各文件操作行、「涉及文件」标签及 Diff 审查文件列表的文件名后统一加上 35+ 种主流格式的原生风格 16×16 SVG 图标（JS/TS/React/Python/Vue/JSON/Shell/Rust/Go/C++/SQL/PDF/Office/音视频/Blender/PSD 等）。
+> Insi Code v0.6.49 优化界面精简度与自定义模型厂商在线状态可视性：1) 将界面语言切换从侧边栏底部移入「设置 → 常规」顶部并支持设置搜索直达，释放底部账号栏空间（登录页与设置中心均保持 10 语与跟随系统切换）；2) 为自定义模型厂商（直连）新增零 token 双阶段连通性轮询（优先 GET /models，不支持时自动回退 POST {} 端点探活，支持 Anthropic Bearer 与同域路径兜底）；3) 供应商卡片与模型切换下拉列表实时展示状态标识——成功连接后保持绿色常亮与毫秒延迟（后台 30s/60s 自动重检不闪烁），异常时精准区分限流、鉴权失败、超时、地址异常与连接异常，点击状态徽章或顶部刷新可立即复检，并同步适配 10 种界面语言。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.48.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.48/Insi-Code-Setup-0.6.48.exe)（214.09 MB）
-- **SHA-256**：`00b821cf15c95f396d949362453ebb994dd3c7999d314ad4e3b423f1b3b80713`
+- **直接下载**：[Insi-Code-Setup-0.6.49.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.49/Insi-Code-Setup-0.6.49.exe)（214.10 MB）
+- **SHA-256**：`d167b04eac305fc832229a420e6a75cc44e6b3219462f146d133a84d5b3b0c35`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
