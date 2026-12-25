@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.45`
+## 最新版本：`v0.6.46`
 
-> Insi Code v0.6.45 重点优化四季与节日氛围引擎在低配硬件与高刷高分屏下的丝滑性能：1) 新增 high / balanced / eco 三档硬件自适应与运行时滞后升降档（依据 CPU 核心数、内存、Save-Data 与视口面积自动匹配上限 DPR 1.5/1.25/1.0、帧率上限 60/48/30fps 与粒子密度 1.0/0.78/0.55，连续 >=1500ms 慢帧平滑降档，连续 >=8000ms 快帧恢复且不超过硬件初始上限）；2) 移除每帧 ctx.shadowBlur，改用偏移柔和阴影与离屏积雪缓存（groundCache / inputCache，按档位 85/100/140ms 节流重绘并在主题切换时立即刷新）；3) 预渲染 glint / goldStar / firefly 离屏精灵消除每帧渐变分配，非旋转雪花跳过 save/restore，采用 resetParticle 原地复用减少 GC，光标排斥改用 distSq 避免逐粒子开方；4) pointermove 零布局/DOM 查询且过滤 <1.5px 微抖，MutationObserver 改为 200ms 防抖，Canvas 启用 contain: strict 与 will-change: transform，窗口失焦自动降至 12fps（eco 档直接暂停）。
+> Insi Code v0.6.46 新增桌面端「录音模式」（记录整段对话，停止后自动总结分析）并加固长录音稳定性：1) 输入框空态发送槽位新增录音模式按钮，严格使用当前套餐已配置的 ASR 槽位与聊天模型，支持实时流式识别并在非流式模型或中途断连时无缝切换 60 秒分段 HTTP WAV 转写（最长 2 小时），彻底修复实时 WS 中途关闭静默丢流问题；2) 默认「双方对话」全向拾音（支持一键切回「近场本人」抗背景音），支持暂停/继续、实时滚动文稿折叠展开、>=10 秒取消二次确认、切账号与窗口关闭保护，并与短语音输入及 Live 通话互斥；3) 支持「填入输入框」与「停止并分析」双出口，分析回合采用分离展示气泡与只读安全执行（forceReadonly），绝不误改本地文件或执行副作用命令。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.45.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.45/Insi-Code-Setup-0.6.45.exe)（214.01 MB）
-- **SHA-256**：`26d0c1cc4b4fde1b91d4a4494f3ac8eab289136cdd284d9af7a5354e70ce6f09`
+- **直接下载**：[Insi-Code-Setup-0.6.46.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.46/Insi-Code-Setup-0.6.46.exe)（214.02 MB）
+- **SHA-256**：`cf1ef60c2cf5369c576eb3608d0360f01fc26b0b00625a5f3a811f04c490a1e6`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
