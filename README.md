@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.46`
+## 最新版本：`v0.6.47`
 
-> Insi Code v0.6.46 新增桌面端「录音模式」（记录整段对话，停止后自动总结分析）并加固长录音稳定性：1) 输入框空态发送槽位新增录音模式按钮，严格使用当前套餐已配置的 ASR 槽位与聊天模型，支持实时流式识别并在非流式模型或中途断连时无缝切换 60 秒分段 HTTP WAV 转写（最长 2 小时），彻底修复实时 WS 中途关闭静默丢流问题；2) 默认「双方对话」全向拾音（支持一键切回「近场本人」抗背景音），支持暂停/继续、实时滚动文稿折叠展开、>=10 秒取消二次确认、切账号与窗口关闭保护，并与短语音输入及 Live 通话互斥；3) 支持「填入输入框」与「停止并分析」双出口，分析回合采用分离展示气泡与只读安全执行（forceReadonly），绝不误改本地文件或执行副作用命令。
+> Insi Code v0.6.47 新增主流 10 语言国际化适配（跟随系统 + 简体中文 / 繁體中文 / English / 日本語 / 한국어 / Español / Français / Deutsch / Português / Tiếng Việt）：1) 登录弹窗、侧边栏底部栏与设置外观页提供一键热切换（免重启），支持云端偏好同步与首屏防闪同步；2) 9 个非简体中文词典采用按需分块懒加载（简体中文零额外开销），严格屏蔽 Markdown 正文、用户消息、代码、Diff、终端与录音实时转写区防误译；3) Electron 原生编辑/右键菜单、系统文件与提示弹窗、桌面完成通知、欢迎语、日期时间格式、语音/录音模式识别语言、录音只读分析提示词及 AI 默认回复语言均全面联动当前界面语言。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.46.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.46/Insi-Code-Setup-0.6.46.exe)（214.02 MB）
-- **SHA-256**：`cf1ef60c2cf5369c576eb3608d0360f01fc26b0b00625a5f3a811f04c490a1e6`
+- **直接下载**：[Insi-Code-Setup-0.6.47.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.47/Insi-Code-Setup-0.6.47.exe)（214.09 MB）
+- **SHA-256**：`72e134d2a87afb8861f799ee7a7f6927993e5b60ade4dbbc7f83765249ebbf43`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
