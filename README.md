@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.49`
+## 最新版本：`v0.6.50`
 
-> Insi Code v0.6.49 优化界面精简度与自定义模型厂商在线状态可视性：1) 将界面语言切换从侧边栏底部移入「设置 → 常规」顶部并支持设置搜索直达，释放底部账号栏空间（登录页与设置中心均保持 10 语与跟随系统切换）；2) 为自定义模型厂商（直连）新增零 token 双阶段连通性轮询（优先 GET /models，不支持时自动回退 POST {} 端点探活，支持 Anthropic Bearer 与同域路径兜底）；3) 供应商卡片与模型切换下拉列表实时展示状态标识——成功连接后保持绿色常亮与毫秒延迟（后台 30s/60s 自动重检不闪烁），异常时精准区分限流、鉴权失败、超时、地址异常与连接异常，点击状态徽章或顶部刷新可立即复检，并同步适配 10 种界面语言。
+> Insi Code v0.6.50：完成 R1-R5 联合加固——修复录音暂停失败继续收音、恢复状态失真、填入输入框被提前终稿覆盖与 WebM 续段重复音频问题；新增原生 Win32 InsiTreeKill.exe 与三阶段中断/代际隔离机制保障进程树退出确定性；修复流式滚动回底/近底重连、模型厂商轮询并发上限与版本校验、同名目录行数统计与源码归档零测试残留。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.49.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.49/Insi-Code-Setup-0.6.49.exe)（214.10 MB）
-- **SHA-256**：`d167b04eac305fc832229a420e6a75cc44e6b3219462f146d133a84d5b3b0c35`
+- **直接下载**：[Insi-Code-Setup-0.6.50.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.50/Insi-Code-Setup-0.6.50.exe)（214.11 MB）
+- **SHA-256**：`b86dd5cc1e9ae2d6a7938857fc0fca36c987f0db5f9f0e20f5397eb1ae7ef295`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
