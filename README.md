@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.51`
+## 最新版本：`v0.6.52`
 
-> Insi Code v0.6.51：完成 R6-R8 联合加固——新增独占非继承 Windows Job Object 启动器 InsiJobLauncher.exe 与 --job 进程树终止/只读复核，消除提前退出中间进程后的后台漏写与无归属误确认；修复并发复核等待预算互扰、ChildExitReaper 诊断异常与同 ID 替换错算；加固双端录音切换账号、非用户意图自动分析与旧录音器迟到错误隔离，并保留 Codex v0.179.0 内核。
+> Insi Code v0.6.52：全新推出 Live 语音最高优先级置顶浮窗（样板 A · 灵动岛胶囊）——仅在启用 Live 时自动唤起，采用 screen-saver 最高置顶层与全屏应用上方可见，支持收起态顶部居中零抢焦点胶囊、高风险权限审批自动展开与结案自动收回、跨屏多 DPI 拖拽归位、原生截屏自排除防套娃以及异常关闭自动停机防误计费；同步精简设置页「电脑控制 → Insi Live 实时语音协同」冗余说明文案，并保留 Codex v0.179.0 内核。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.51.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.51/Insi-Code-Setup-0.6.51.exe)（214.13 MB）
-- **SHA-256**：`e21bb09126121cdf62c391eb115ece0fd222dce4275ed847e68bfcf290d153c9`
+- **直接下载**：[Insi-Code-Setup-0.6.52.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.52/Insi-Code-Setup-0.6.52.exe)（214.16 MB）
+- **SHA-256**：`cc63ca5013e75ec4f8968ad7cdc904471e2fa50a67cbd17b948ff5285acb13a1`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
