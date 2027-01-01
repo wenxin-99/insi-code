@@ -2,14 +2,14 @@
 
 Insi Code 桌面端官方发布与自动更新仓库。
 
-## 最新版本：`v0.6.52`
+## 最新版本：`v0.6.53`
 
-> Insi Code v0.6.52：全新推出 Live 语音最高优先级置顶浮窗（样板 A · 灵动岛胶囊）——仅在启用 Live 时自动唤起，采用 screen-saver 最高置顶层与全屏应用上方可见，支持收起态顶部居中零抢焦点胶囊、高风险权限审批自动展开与结案自动收回、跨屏多 DPI 拖拽归位、原生截屏自排除防套娃以及异常关闭自动停机防误计费；同步精简设置页「电脑控制 → Insi Live 实时语音协同」冗余说明文案，并保留 Codex v0.179.0 内核。
+> Insi Code v0.6.53：强化 Live 灵动岛置顶浮窗实时进度体验——① 增强最高置顶保活（2s screen-saver+moveTop、失焦与多屏分辨率变更自动重申）并与电脑操控急停条自动错位防重叠；② 新增工具中文人话步骤翻译与实时多步执行时间线（已完成/进行中/待确认/失败一目了然）；③ 胶囊收起态底部新增极细流光进度条并直显「步骤 N · 当前动作」，切到任意软件也能一眼看清执行到哪一步，并保留 Codex v0.179.0 内核。
 
 ### Windows x64 安装包
 
-- **直接下载**：[Insi-Code-Setup-0.6.52.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.52/Insi-Code-Setup-0.6.52.exe)（214.16 MB）
-- **SHA-256**：`cc63ca5013e75ec4f8968ad7cdc904471e2fa50a67cbd17b948ff5285acb13a1`
+- **直接下载**：[Insi-Code-Setup-0.6.53.exe](https://github.com/wenxin-99/insi-code/releases/download/v0.6.53/Insi-Code-Setup-0.6.53.exe)（214.16 MB）
+- **SHA-256**：`a1c864542fdc1b207346333ee70c36716489a0923daf607532de3b4fab91faf3`
 - **Codex 执行内核**（热更新包）：[codex-engine-0.179.0-win32-x64.tar.gz](https://github.com/wenxin-99/insi-code/releases/download/v0.6.28/codex-engine-0.179.0-win32-x64.tar.gz)（`67400ac300b41a731d36ef65f74fce162e519a7575ec8584318dfc058f177996`）
 
 ### 自动更新机制
